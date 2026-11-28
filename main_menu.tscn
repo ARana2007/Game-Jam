@@ -226,7 +226,6 @@ script = ExtResource("5_nlkkf")
 [node name="BreakfastInParis(chosic_com)" type="AudioStreamPlayer" parent="." unique_id=1741265902]
 stream = ExtResource("4_jix8l")
 autoplay = true
-bus = &"Music"
 
 [connection signal="pressed" from="MainButtons/StartButton" to="." method="_on_start_pressed"]
 [connection signal="pressed" from="MainButtons/OptionsButton" to="." method="_on_options_pressed"]
