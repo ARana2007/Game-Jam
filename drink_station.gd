@@ -133,4 +133,8 @@ func drop_cup():
 				add_ingredient("vanilla")
 			"CaramelZone":
 				add_ingredient("caramel")
+			"ChocolateZone":
+				add_ingredient("chocolate")
+			"TeaBagZone":
+				add_ingredient("tea bag")
 	cup_area.position = cup_start_pos  # snap back
