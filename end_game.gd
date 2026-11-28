@@ -1,0 +1,25 @@
+extends Control
+
+@onready var result_label = %ResultLabel
+@onready var money_label = %MoneyLabel
+
+func _ready():
+	
+	if GameState.won:
+		result_label.text = "Shift Complete!"
+		result_label.modulate = Color(0.5, 1, 0.5)
+	else:
+		result_label.text = "Time's Up: Shift Failed"
+		result_label.text = Color(1, 0.5, 0.5)
+	
+	money_label.text = "Earned £%d / £%d" % [GameState.money, GameState.target_money]
+	
+	%PlayAgainButton.pressed.connect(_on_play_again)
+	%MenuButton.pressed.connect(_on_menu)
+	
+func _on_play_again():
+	GameState.start_game()
+
+func _on_menu():
+	get_tree().change_scene_to_file("res://MainMenu.tscn")
+	

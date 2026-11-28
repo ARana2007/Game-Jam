@@ -1,19 +1,35 @@
 [gd_scene format=3 uid="uid://wu71jfesyga8"]
 
-[ext_resource type="Texture2D" uid="uid://cjk3wcpg4jhsb" path="res://MainMenuBackground.jpg" id="1_47ayc"]
+[ext_resource type="Script" uid="uid://bx5730qbluwiq" path="res://end_game.gd" id="1_150j3"]
+[ext_resource type="Texture2D" uid="uid://cwx3fujbm2821" path="res://drink-station-bg.png" id="2_tf8rs"]
+[ext_resource type="FontFile" uid="uid://bu2irctsf4uwy" path="res://ARCADECLASSIC.TTF" id="3_lvmfc"]
 
 [sub_resource type="StyleBoxTexture" id="StyleBoxTexture_da3m3"]
-texture = ExtResource("1_47ayc")
+texture = ExtResource("2_tf8rs")
+modulate_color = Color(0.27996668, 0.2799667, 0.27996668, 1)
 
-[node name="Control" type="Control" unique_id=1949378602]
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_h32ra"]
+bg_color = Color(0.75494474, 0.53917, 0.223214, 1)
+border_color = Color(0.5033433, 0.3505855, 0.12456592, 1)
+corner_radius_top_left = 16
+corner_radius_top_right = 16
+corner_radius_bottom_right = 16
+corner_radius_bottom_left = 16
+shadow_size = 5
+shadow_offset = Vector2(0, 3.41)
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_vm4lo"]
+
+[node name="EndGameScreen" type="Control" unique_id=1949378602]
 layout_mode = 3
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
+script = ExtResource("1_150j3")
 
-[node name="Panel" type="Panel" parent="." unique_id=931474430]
+[node name="Background" type="Panel" parent="." unique_id=931474430]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -21,3 +37,89 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 theme_override_styles/panel = SubResource("StyleBoxTexture_da3m3")
+
+[node name="Panel" type="Panel" parent="Background" unique_id=1933270755]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -368.5
+offset_top = -197.5
+offset_right = 368.5
+offset_bottom = 197.5
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Background/Panel" unique_id=315139783]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -124.0
+offset_top = -121.0
+offset_right = 124.0
+offset_bottom = 65.5
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="ResultLabel" type="Label" parent="Background/Panel/VBoxContainer" unique_id=62031442]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("3_lvmfc")
+theme_override_font_sizes/font_size = 27
+text = "Result: "
+
+[node name="MoneyLabel" type="Label" parent="Background/Panel/VBoxContainer" unique_id=2105100115]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("3_lvmfc")
+theme_override_font_sizes/font_size = 27
+text = "Money  Earnt: "
+
+[node name="MainMenuButton" type="Button" parent="Background/Panel" unique_id=1720873099]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -156.0
+offset_top = 75.0
+offset_right = -24.0
+offset_bottom = 134.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_vertical = 3
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("3_lvmfc")
+theme_override_font_sizes/font_size = 26
+theme_override_styles/normal = SubResource("StyleBoxFlat_h32ra")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_h32ra")
+theme_override_styles/hover = SubResource("StyleBoxFlat_h32ra")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_vm4lo")
+text = "Main  Menu"
+
+[node name="PlayAgainButton" type="Button" parent="Background/Panel" unique_id=101592148]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = 31.0
+offset_top = 75.0
+offset_right = 166.0
+offset_bottom = 134.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_vertical = 3
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("3_lvmfc")
+theme_override_font_sizes/font_size = 26
+theme_override_styles/normal = SubResource("StyleBoxFlat_h32ra")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_h32ra")
+theme_override_styles/hover = SubResource("StyleBoxFlat_h32ra")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_vm4lo")
+text = "Play  Again"
