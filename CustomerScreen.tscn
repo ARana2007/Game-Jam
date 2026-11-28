@@ -4,6 +4,8 @@
 [ext_resource type="Script" uid="uid://bde5bu5ejinud" path="res://customer_screen.gd" id="1_sj7fc"]
 [ext_resource type="FontFile" uid="uid://bu2irctsf4uwy" path="res://ARCADECLASSIC.TTF" id="2_sj7fc"]
 [ext_resource type="AudioStream" uid="uid://bm0ug1s70q61x" path="res://Breakfast-in-Paris(chosic.com).mp3" id="4_aewtj"]
+[ext_resource type="Texture2D" uid="uid://cuglponqsbe3" path="res://speed-up-icon.png" id="5_li66d"]
+[ext_resource type="Script" uid="uid://f28v7d5ipx60" path="res://slow_button.gd" id="6_qa76w"]
 
 [node name="CustomerScreen" type="Control" unique_id=300017161]
 layout_mode = 3
@@ -170,3 +172,23 @@ text = "Time: "
 [node name="BreakfastInParis(chosic_com)" type="AudioStreamPlayer" parent="." unique_id=99935525]
 stream = ExtResource("4_aewtj")
 autoplay = true
+
+[node name="SlowButton" type="TextureButton" parent="." unique_id=1387991438]
+layout_mode = 0
+offset_left = 902.0
+offset_top = 3.0
+offset_right = 966.0
+offset_bottom = 67.0
+texture_normal = ExtResource("5_li66d")
+ignore_texture_size = true
+stretch_mode = 5
+script = ExtResource("6_qa76w")
+
+[node name="CooldownLabel" type="Label" parent="SlowButton" unique_id=142541023]
+layout_mode = 0
+offset_left = 13.0
+offset_top = 18.0
+offset_right = 53.0
+offset_bottom = 41.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("2_sj7fc")

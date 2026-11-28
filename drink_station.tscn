@@ -3,7 +3,9 @@
 [ext_resource type="Script" uid="uid://tqgri4ws5aph" path="res://drink_station.gd" id="1_40jj3"]
 [ext_resource type="Texture2D" uid="uid://dhnr1c16g7hd8" path="res://first wall test.png" id="2_4fob8"]
 [ext_resource type="FontFile" uid="uid://bu2irctsf4uwy" path="res://ARCADECLASSIC.TTF" id="3_6bcrr"]
-[ext_resource type="Texture2D" uid="uid://g0pkdfu1wph3" path="res://coffee-sprite-sheet-1.png" id="3_yp7ie"]
+[ext_resource type="Texture2D" uid="uid://bfvrn2pflrrkb" path="res://coffee-sprite-sheet-1.png" id="3_yp7ie"]
+[ext_resource type="Texture2D" uid="uid://cuglponqsbe3" path="res://speed-up-icon.png" id="4_2sm7n"]
+[ext_resource type="Script" uid="uid://f28v7d5ipx60" path="res://slow_button.gd" id="5_mbhss"]
 
 [sub_resource type="StyleBoxTexture" id="StyleBoxTexture_me3gb"]
 texture = ExtResource("2_4fob8")
@@ -16,6 +18,18 @@ bg_color = Color(0.43519226, 0.4351923, 0.43519217, 1)
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_nan2h"]
 bg_color = Color(0.75686276, 0.5372549, 0.22352941, 1)
 
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_6bcrr"]
+bg_color = Color(0.75494474, 0.53917, 0.223214, 1)
+border_color = Color(0.5033433, 0.3505855, 0.12456592, 1)
+corner_radius_top_left = 16
+corner_radius_top_right = 16
+corner_radius_bottom_right = 16
+corner_radius_bottom_left = 16
+shadow_size = 5
+shadow_offset = Vector2(0, 3.41)
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_jv2ae"]
+
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_me3gb"]
 size = Vector2(180, 180)
 
@@ -27,6 +41,10 @@ layout_mode = 3
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
+offset_left = 4.0
+offset_top = -2.0
+offset_right = 4.0
+offset_bottom = -2.0
 grow_horizontal = 2
 grow_vertical = 2
 script = ExtResource("1_40jj3")
@@ -36,6 +54,10 @@ layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
+offset_left = 1.0
+offset_top = 1.0
+offset_right = 1.0
+offset_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 theme_override_styles/panel = SubResource("StyleBoxTexture_me3gb")
@@ -100,13 +122,41 @@ offset_right = 171.0
 offset_bottom = 272.0
 text = "Cup Button"
 
-[node name="ServeButton" type="Button" parent="." unique_id=1235871233]
+[node name="SlowButton" type="TextureButton" parent="." unique_id=214101483]
+layout_mode = 0
+offset_left = 1044.0
+offset_top = 131.0
+offset_right = 1108.0
+offset_bottom = 195.0
+texture_normal = ExtResource("4_2sm7n")
+ignore_texture_size = true
+stretch_mode = 5
+script = ExtResource("5_mbhss")
+
+[node name="CooldownLabel" type="Label" parent="SlowButton" unique_id=2071511836]
+layout_mode = 0
+offset_left = 13.0
+offset_top = 18.0
+offset_right = 53.0
+offset_bottom = 41.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("3_6bcrr")
+
+[node name="ServeButton" type="Button" parent="." unique_id=1338339603]
 layout_mode = 0
 offset_left = 996.0
-offset_top = 201.0
-offset_right = 1105.0
-offset_bottom = 271.0
-text = "Serve Button"
+offset_top = 235.0
+offset_right = 1142.0
+offset_bottom = 263.0
+size_flags_vertical = 3
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("3_6bcrr")
+theme_override_font_sizes/font_size = 26
+theme_override_styles/normal = SubResource("StyleBoxFlat_6bcrr")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_6bcrr")
+theme_override_styles/hover = SubResource("StyleBoxFlat_6bcrr")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_jv2ae")
+text = "Serve Drink"
 
 [node name="EspressoZone" type="Area2D" parent="." unique_id=1255117554]
 position = Vector2(285, 305)
