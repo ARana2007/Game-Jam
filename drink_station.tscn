@@ -1,0 +1,196 @@
+[gd_scene format=3 uid="uid://cjnwn6wx0ddx7"]
+
+[ext_resource type="Script" uid="uid://tqgri4ws5aph" path="res://drink_station.gd" id="1_40jj3"]
+[ext_resource type="Texture2D" uid="uid://dhnr1c16g7hd8" path="res://first wall test.png" id="2_4fob8"]
+[ext_resource type="Texture2D" uid="uid://g0pkdfu1wph3" path="res://coffee-sprite-sheet-1.png" id="3_yp7ie"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_me3gb"]
+texture = ExtResource("2_4fob8")
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_me3gb"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_1vst6"]
+bg_color = Color(0.43519226, 0.4351923, 0.43519217, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_nan2h"]
+bg_color = Color(0.75686276, 0.5372549, 0.22352941, 1)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_me3gb"]
+size = Vector2(180, 180)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_2sm7n"]
+size = Vector2(112, 64)
+
+[node name="DrinkStation" type="Control" unique_id=392823912]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_40jj3")
+
+[node name="BrownBackground" type="Panel" parent="." unique_id=45227247]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxTexture_me3gb")
+
+[node name="CounterTop" type="Panel" parent="." unique_id=945896718]
+layout_mode = 0
+offset_top = 431.0
+offset_right = 1152.0
+offset_bottom = 552.0
+theme_override_styles/panel = SubResource("StyleBoxFlat_me3gb")
+
+[node name="CounterSide" type="Panel" parent="." unique_id=662288228]
+layout_mode = 0
+offset_top = 548.0
+offset_right = 1152.0
+offset_bottom = 594.0
+theme_override_styles/panel = SubResource("StyleBoxFlat_1vst6")
+
+[node name="Panel" type="Panel" parent="." unique_id=1321903638]
+layout_mode = 0
+offset_left = 1051.0
+offset_top = 1.0
+offset_right = 1151.0
+offset_bottom = 33.0
+theme_override_styles/panel = SubResource("StyleBoxFlat_nan2h")
+
+[node name="OrderLabel" type="Label" parent="." unique_id=1001756391]
+layout_mode = 0
+offset_left = 525.0
+offset_top = 8.0
+offset_right = 571.0
+offset_bottom = 31.0
+text = "Order"
+
+[node name="MoneyLabel" type="Label" parent="." unique_id=1494511689]
+layout_mode = 1
+anchors_preset = -1
+anchor_right = 0.109000005
+anchor_bottom = 0.13700001
+offset_left = 1063.0
+offset_top = 3.0
+offset_right = 1000.432
+offset_bottom = -55.77601
+text = "Money"
+
+[node name="CupLabel" type="Label" parent="." unique_id=1257171663]
+layout_mode = 0
+offset_left = 857.0
+offset_top = 2.0
+offset_right = 891.0
+offset_bottom = 27.0
+text = "Cup"
+
+[node name="CupButton" type="Button" parent="." unique_id=470164841]
+layout_mode = 0
+offset_left = 75.0
+offset_top = 202.0
+offset_right = 171.0
+offset_bottom = 272.0
+text = "Cup Button"
+
+[node name="ServeButton" type="Button" parent="." unique_id=1235871233]
+layout_mode = 0
+offset_left = 996.0
+offset_top = 201.0
+offset_right = 1105.0
+offset_bottom = 271.0
+text = "Serve Button"
+
+[node name="EspressoZone" type="Area2D" parent="." unique_id=1255117554]
+position = Vector2(285, 305)
+
+[node name="ColorRect" type="ColorRect" parent="EspressoZone" unique_id=1886446465]
+offset_left = 33.0
+offset_top = 27.0
+offset_right = 214.0
+offset_bottom = 205.0
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="EspressoZone" unique_id=646527806]
+position = Vector2(124, 116)
+shape = SubResource("RectangleShape2D_me3gb")
+
+[node name="Label" type="Label" parent="EspressoZone" unique_id=329909326]
+offset_left = 86.0
+offset_top = -9.0
+offset_right = 155.0
+offset_bottom = 14.0
+text = "Espresso"
+
+[node name="MilkZone" type="Area2D" parent="." unique_id=347473657]
+position = Vector2(493, 302)
+
+[node name="ColorRect" type="ColorRect" parent="MilkZone" unique_id=1287589191]
+offset_left = 33.0
+offset_top = 27.0
+offset_right = 214.0
+offset_bottom = 205.0
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="MilkZone" unique_id=986883256]
+position = Vector2(124, 116)
+shape = SubResource("RectangleShape2D_me3gb")
+
+[node name="Label" type="Label" parent="MilkZone" unique_id=1358032918]
+offset_left = 98.0
+offset_right = 138.0
+offset_bottom = 23.0
+text = "Milk"
+
+[node name="WaterZone" type="Area2D" parent="." unique_id=1858053037]
+position = Vector2(709, 297)
+
+[node name="ColorRect" type="ColorRect" parent="WaterZone" unique_id=2123656508]
+offset_left = 33.0
+offset_top = 27.0
+offset_right = 214.0
+offset_bottom = 205.0
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="WaterZone" unique_id=600360960]
+position = Vector2(124, 116)
+shape = SubResource("RectangleShape2D_me3gb")
+
+[node name="Label" type="Label" parent="WaterZone" unique_id=1441278915]
+offset_left = 89.0
+offset_right = 136.0
+offset_bottom = 23.0
+text = "Water"
+
+[node name="BinZone" type="Area2D" parent="." unique_id=1147197674]
+position = Vector2(923, 292)
+
+[node name="ColorRect" type="ColorRect" parent="BinZone" unique_id=718437079]
+offset_left = 33.0
+offset_top = 27.0
+offset_right = 214.0
+offset_bottom = 205.0
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="BinZone" unique_id=700627774]
+position = Vector2(124, 116)
+shape = SubResource("RectangleShape2D_me3gb")
+
+[node name="Label" type="Label" parent="BinZone" unique_id=243316520]
+offset_left = 55.0
+offset_right = 95.0
+offset_bottom = 23.0
+text = "Bin"
+
+[node name="Cup" type="Area2D" parent="." unique_id=1359367304]
+position = Vector2(58, 428)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Cup" unique_id=1368706476]
+position = Vector2(68, 51)
+shape = SubResource("RectangleShape2D_2sm7n")
+
+[node name="Sprite2D" type="Sprite2D" parent="Cup" unique_id=857705601]
+position = Vector2(64, 55)
+scale = Vector2(4.258, 4)
+texture = ExtResource("3_yp7ie")
+hframes = 4
+vframes = 4
