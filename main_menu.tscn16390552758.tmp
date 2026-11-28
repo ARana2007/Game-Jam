@@ -1,0 +1,236 @@
+[gd_scene format=3 uid="uid://d1iductknuh4t"]
+
+[ext_resource type="Texture2D" uid="uid://cjk3wcpg4jhsb" path="res://MainMenuBackground.jpg" id="1_7vrkn"]
+[ext_resource type="Script" uid="uid://cc2tsrf6l7f8d" path="res://main_menu.gd" id="1_fu7sn"]
+[ext_resource type="FontFile" uid="uid://bu2irctsf4uwy" path="res://ARCADECLASSIC.TTF" id="2_fu7sn"]
+[ext_resource type="Script" uid="uid://23nbq0bppsw5" path="res://audio_control.gd" id="4_glbon"]
+[ext_resource type="AudioStream" uid="uid://bm0ug1s70q61x" path="res://Breakfast-in-Paris(chosic.com).mp3" id="4_jix8l"]
+[ext_resource type="Script" uid="uid://dws5xkm5s5eld" path="res://full_screen_control.gd" id="5_nlkkf"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_r53xc"]
+texture = ExtResource("1_7vrkn")
+modulate_color = Color(0.64739496, 0.647395, 0.6473949, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_r53xc"]
+bg_color = Color(0.75494474, 0.53917, 0.223214, 1)
+border_color = Color(0.5033433, 0.3505855, 0.12456592, 1)
+corner_radius_top_left = 16
+corner_radius_top_right = 16
+corner_radius_bottom_right = 16
+corner_radius_bottom_left = 16
+shadow_size = 5
+shadow_offset = Vector2(0, 3.41)
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_7vrkn"]
+
+[sub_resource type="StyleBoxLine" id="StyleBoxLine_r53xc"]
+color = Color(1, 1, 1, 1)
+thickness = 6
+
+[sub_resource type="StyleBoxLine" id="StyleBoxLine_y45cb"]
+color = Color(0.7529412, 0.5372549, 0.22352941, 1)
+thickness = 6
+
+[node name="MainMenu" type="Control" unique_id=1345723480]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -3.0
+offset_top = -3.0
+offset_right = -3.0
+offset_bottom = -3.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_fu7sn")
+
+[node name="Panel" type="Panel" parent="." unique_id=29661786]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxTexture_r53xc")
+
+[node name="MainButtons" type="VBoxContainer" parent="." unique_id=228882530]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -156.5
+offset_top = -37.0
+offset_right = 156.5
+offset_bottom = 155.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 13
+
+[node name="StartButton" type="Button" parent="MainButtons" unique_id=129670009]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("2_fu7sn")
+theme_override_font_sizes/font_size = 26
+theme_override_styles/normal = SubResource("StyleBoxFlat_r53xc")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_r53xc")
+theme_override_styles/hover = SubResource("StyleBoxFlat_r53xc")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_7vrkn")
+text = "Start Game"
+
+[node name="OptionsButton" type="Button" parent="MainButtons" unique_id=144074178]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("2_fu7sn")
+theme_override_font_sizes/font_size = 26
+theme_override_styles/normal = SubResource("StyleBoxFlat_r53xc")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_r53xc")
+theme_override_styles/hover = SubResource("StyleBoxFlat_r53xc")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_7vrkn")
+text = "Options"
+
+[node name="ExitButton" type="Button" parent="MainButtons" unique_id=321057934]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("2_fu7sn")
+theme_override_font_sizes/font_size = 26
+theme_override_styles/normal = SubResource("StyleBoxFlat_r53xc")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_r53xc")
+theme_override_styles/hover = SubResource("StyleBoxFlat_r53xc")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_7vrkn")
+text = "Exit"
+
+[node name="Label" type="Label" parent="." unique_id=1384673550]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -209.0
+offset_top = -194.0
+offset_right = 209.0
+offset_bottom = -94.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+theme_override_constants/shadow_offset_x = 0
+theme_override_constants/shadow_offset_y = 7
+theme_override_fonts/font = ExtResource("2_fu7sn")
+theme_override_font_sizes/font_size = 98
+text = "Be  Fast!"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Options" type="Panel" parent="." unique_id=1015560913]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -409.0
+offset_top = -242.0
+offset_right = 397.0
+offset_bottom = 267.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Label" type="Label" parent="Options" unique_id=463509381]
+layout_mode = 1
+anchors_preset = 10
+anchor_right = 1.0
+offset_right = 9.0
+offset_bottom = 89.5
+grow_horizontal = 2
+theme_override_fonts/font = ExtResource("2_fu7sn")
+theme_override_font_sizes/font_size = 45
+text = "Options"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="BackButton" type="Button" parent="Options" unique_id=634195073]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -81.75
+offset_top = 169.0
+offset_right = 81.75
+offset_bottom = 227.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_vertical = 3
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("2_fu7sn")
+theme_override_font_sizes/font_size = 26
+theme_override_styles/normal = SubResource("StyleBoxFlat_r53xc")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_r53xc")
+theme_override_styles/hover = SubResource("StyleBoxFlat_r53xc")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_7vrkn")
+text = "Back"
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Options" unique_id=2004871268]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -165.25
+offset_top = -142.5
+offset_right = 165.25
+offset_bottom = 87.5
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 52
+
+[node name="HBoxContainer" type="HBoxContainer" parent="Options/VBoxContainer" unique_id=1524982328]
+layout_mode = 2
+theme_override_constants/separation = 13
+
+[node name="Label" type="Label" parent="Options/VBoxContainer/HBoxContainer" unique_id=1430225424]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("2_fu7sn")
+theme_override_font_sizes/font_size = 22
+text = "Music Volume"
+
+[node name="AudioControl" type="HSlider" parent="Options/VBoxContainer/HBoxContainer" unique_id=1128924869]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 4
+theme_override_styles/slider = SubResource("StyleBoxLine_r53xc")
+theme_override_styles/grabber_area = SubResource("StyleBoxLine_y45cb")
+theme_override_styles/grabber_area_highlight = SubResource("StyleBoxLine_y45cb")
+max_value = 1.0
+step = 0.05
+value = 1.0
+script = ExtResource("4_glbon")
+audio_bus_name = "Music"
+
+[node name="FullScreenControl" type="CheckButton" parent="Options/VBoxContainer" unique_id=1672093877]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("2_fu7sn")
+theme_override_font_sizes/font_size = 22
+theme_override_colors/button_checked_color = Color(0.7529412, 0.5372549, 0.22352941, 1)
+text = "FullScreen"
+script = ExtResource("5_nlkkf")
+
+[node name="BreakfastInParis(chosic_com)" type="AudioStreamPlayer" parent="." unique_id=1741265902]
+stream = ExtResource("4_jix8l")
+autoplay = true
+bus = &"Music"
+
+[connection signal="pressed" from="MainButtons/StartButton" to="." method="_on_start_pressed"]
+[connection signal="pressed" from="MainButtons/OptionsButton" to="." method="_on_options_pressed"]
+[connection signal="pressed" from="MainButtons/ExitButton" to="." method="_on_exit_pressed"]
+[connection signal="pressed" from="Options/BackButton" to="." method="_on_back_options_pressed"]
+[connection signal="value_changed" from="Options/VBoxContainer/HBoxContainer/AudioControl" to="Options/VBoxContainer/HBoxContainer/AudioControl" method="_on_value_changed"]
+[connection signal="toggled" from="Options/VBoxContainer/FullScreenControl" to="Options/VBoxContainer/FullScreenControl" method="_on_toggled"]

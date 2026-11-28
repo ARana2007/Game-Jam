@@ -3,10 +3,6 @@ extends Control
 @onready var main_buttons: VBoxContainer = $MainButtons
 @onready var options: Panel = $Options
 
-# Called every frame. 'delta' is the elapsed time since the previous frame.
-func _process(delta: float) -> void:
-	pass
-
 func _ready():
 	main_buttons.visible = true
 	options.visible = false
@@ -14,7 +10,6 @@ func _ready():
 
 func _on_start_pressed() -> void:
 	GameState.start_game()
-	# get_tree().change_scene_to_file()
 
 
 func _on_options_pressed() -> void:

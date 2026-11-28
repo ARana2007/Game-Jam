@@ -1,6 +1,5 @@
 extends Node
 
-signal time_up
 signal money_changed(new_amount)
 
 const game_length = 240.0 # seconds per run
@@ -11,6 +10,7 @@ var target_money := 50
 var time_left := game_length
 var running := false
 var won := false
+var made_correctly := true
 
 var customer_order := {} # customer order
 var entered_order := {} # what is entered on registered
@@ -20,6 +20,7 @@ func start_game():
 	time_left = game_length
 	running = true
 	won = false
+	made_correctly = true
 	customer_order = {}
 	entered_order = {}
 	get_tree().change_scene_to_file("res://CustomerScreen.tscn")
@@ -35,9 +36,10 @@ func _process(delta):
 func _end_game():
 	if not running:
 		return
+	running = false
 	won = money >= target_money
 	print("Game over. Won:", won, "Money ", money)
-	# change_scene_to_file("res://EndScreen.tcsn")
+	get_tree().change_scene_to_file("res://EndGame.tscn")
 
 func _add_money(amount):
 	money += amount
@@ -46,8 +48,9 @@ func _add_money(amount):
 		_end_game()
 			
 func _finish_order():
-	if entered_order == customer_order:
+	if made_correctly and entered_order == customer_order:
 		_add_money(order_reward)
+	made_correctly = true
 	if running:
 		get_tree().change_scene_to_file("res://CustomerScreen.tscn")	
 

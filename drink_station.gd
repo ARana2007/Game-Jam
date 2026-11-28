@@ -2,15 +2,18 @@ extends Control
 
 # Each drink is a list of steps, in order
 const RECIPES = {
-	"Espresso": ["espresso"],
-	"Americano": ["espresso", "water"],
-	"Latte": ["espresso", "milk"],
+	"espresso": ["espresso"],
+	"americano": ["espresso", "water"],
+	"latte": ["espresso", "milk"],
+	"hot chocolate": ["chocolate", "milk"],
+	"mocha": ["espresso", "chocolate", "milk"],
+	"tea": ["tea bag", "water"]
 }
 
 var current_order := ""
+var current_syrup := ""
 var cup: Array = []
 var has_cup := false
-var money := 0
 
 @onready var order_label = $OrderLabel
 @onready var cup_label = $CupLabel
@@ -28,11 +31,27 @@ func _ready():
 	cup_start_pos = cup_area.position
 	new_order()
 	update_labels()
+	
+func _process(_delta):
+	$TimeLabel.text = "TIME: " + GameState._get_time_string()
 
 func new_order():
 	cup_texture.visible = false
-	current_order = RECIPES.keys().pick_random()
+	var order = GameState.entered_order
+	if order.is_empty():
+		order = {"drink": RECIPES.keys().pick_random(), "syrup": "none"}
+	current_order = order["drink"]
+	current_syrup = order.get("syrup", "none")
 	order_label.text = "Order: " + current_order
+	if current_syrup != "none":
+		order_label.text += " with " + current_syrup + " syrup"
+		
+
+func get_recipe() -> Array:
+	var recipe = RECIPES.get(current_order, []).duplicate()
+	if current_syrup != "none":
+		recipe.append(current_syrup)
+	return recipe
 
 func take_cup():
 	if has_cup:
@@ -53,18 +72,12 @@ func add_ingredient(ingredient: String):
 func serve():
 	if not has_cup:
 		return
-	if cup == RECIPES[current_order]:
-		money += 5
-		print("Correct!")
-	else:
-		# decide if a wrong order should remove money or just receive 0
-		# could also be random ( "I want a refund")
-		#money -= 2
-		print("Wrong drink!")
+	GameState.made_correctly = (cup == get_recipe())
 	has_cup = false
 	cup.clear()
-	new_order()
-	update_labels()
+	GameState._finish_order()
+	#new_order()
+	#update_labels()
 
 func bin_cup():
 	has_cup = false
@@ -77,7 +90,7 @@ func update_labels():
 		cup_label.text = "Cup: " + ", ".join(cup)
 	else:
 		cup_label.text = "No cup"
-	money_label.text = "£" + str(money)
+	money_label.text = "£" + str(GameState.money)
 	
 func update_cup_sprite():
 	if cup == ["espresso"]:
@@ -107,6 +120,7 @@ func drop_cup():
 	var zones = cup_area.get_overlapping_areas()
 	if zones.size() > 0:
 		match zones[0].name:
+			#NEED DROP ZONES FOR CHOCOLATE AND TEABAG
 			"EspressoZone":
 				add_ingredient("espresso")
 			"MilkZone":
@@ -115,4 +129,8 @@ func drop_cup():
 				add_ingredient("water")
 			"BinZone":
 				bin_cup()
+			"VanillaZone":
+				add_ingredient("vanilla")
+			"CaramelZone":
+				add_ingredient("caramel")
 	cup_area.position = cup_start_pos  # snap back

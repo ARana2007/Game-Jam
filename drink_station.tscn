@@ -2,6 +2,7 @@
 
 [ext_resource type="Script" uid="uid://tqgri4ws5aph" path="res://drink_station.gd" id="1_40jj3"]
 [ext_resource type="Texture2D" uid="uid://dhnr1c16g7hd8" path="res://first wall test.png" id="2_4fob8"]
+[ext_resource type="FontFile" uid="uid://bu2irctsf4uwy" path="res://ARCADECLASSIC.TTF" id="3_6bcrr"]
 [ext_resource type="Texture2D" uid="uid://g0pkdfu1wph3" path="res://coffee-sprite-sheet-1.png" id="3_yp7ie"]
 
 [sub_resource type="StyleBoxTexture" id="StyleBoxTexture_me3gb"]
@@ -67,6 +68,7 @@ offset_left = 525.0
 offset_top = 8.0
 offset_right = 571.0
 offset_bottom = 31.0
+theme_override_fonts/font = ExtResource("3_6bcrr")
 text = "Order"
 
 [node name="MoneyLabel" type="Label" parent="." unique_id=1494511689]
@@ -74,10 +76,11 @@ layout_mode = 1
 anchors_preset = -1
 anchor_right = 0.109000005
 anchor_bottom = 0.13700001
-offset_left = 1063.0
-offset_top = 3.0
-offset_right = 1000.432
-offset_bottom = -55.77601
+offset_left = 1061.0
+offset_top = 8.0
+offset_right = 998.432
+offset_bottom = -50.77601
+theme_override_fonts/font = ExtResource("3_6bcrr")
 text = "Money"
 
 [node name="CupLabel" type="Label" parent="." unique_id=1257171663]
@@ -86,6 +89,7 @@ offset_left = 857.0
 offset_top = 2.0
 offset_right = 891.0
 offset_bottom = 27.0
+theme_override_fonts/font = ExtResource("3_6bcrr")
 text = "Cup"
 
 [node name="CupButton" type="Button" parent="." unique_id=470164841]
@@ -194,3 +198,11 @@ scale = Vector2(4.258, 4)
 texture = ExtResource("3_yp7ie")
 hframes = 4
 vframes = 4
+
+[node name="TimeLabel" type="Label" parent="." unique_id=304734871]
+layout_mode = 0
+offset_left = 9.0
+offset_right = 84.0
+offset_bottom = 27.0
+theme_override_fonts/font = ExtResource("3_6bcrr")
+text = "TIME: "

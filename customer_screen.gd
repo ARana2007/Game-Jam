@@ -4,7 +4,7 @@ const Drinks = ["latte", "americano", "espresso", "hot chocolate", "mocha", "tea
 const Syrups = ["vanilla", "caramel"]
 const No_Syrup_Drinks = ["tea", "hot chocolate"]
 
-const test_mode := true
+const test_mode := false
 
 var entered = {}
 
@@ -17,7 +17,7 @@ var entered = {}
 @onready var time_label = %TimeLabel
 
 func _ready():
-	if test_mode and not GameState.running:
+	if not GameState.running:
 		GameState.start_game()
 	for button in drink_buttons.get_children():
 		var value = button.text.to_lower()
@@ -33,7 +33,7 @@ func _ready():
 	new_customer()
 	
 func _process(_delta):
-	money_label.text = "MONEY: $%d / $%d" % [GameState.money, GameState.target_money]
+	money_label.text = "MONEY: £%d / £%d" % [GameState.money, GameState.target_money]
 	time_label.text = "TIME: " + GameState._get_time_string()
 	time_label.modulate = Color.RED if GameState.time_left <= 10 else Color.WHITE
 		
@@ -80,13 +80,9 @@ func _on_confirm_pressed():
 			
 	if test_mode:
 		GameState._finish_order_test()
-		new_customer()
 	else:
-		#get.tree().change_scene_to_file("res://DrinkStation.tscn")
-		get_tree().change_scene_to_file("res://MainMenu.tscn")
-				
-				
-				
+		get_tree().change_scene_to_file("res://drink_station.tscn")
+		
 func _update_display():
 	var drink = entered.get("drink", "-")
 	var syrup = entered.get("syrup", "none")
