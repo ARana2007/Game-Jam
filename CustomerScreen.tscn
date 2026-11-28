@@ -1,0 +1,172 @@
+[gd_scene format=3 uid="uid://osoyho7mensn"]
+
+[ext_resource type="Texture2D" uid="uid://bv112m74wenhx" path="res://Plain background.jpg" id="1_hjcjn"]
+[ext_resource type="Script" uid="uid://bde5bu5ejinud" path="res://customer_screen.gd" id="1_sj7fc"]
+[ext_resource type="FontFile" uid="uid://bu2irctsf4uwy" path="res://ARCADECLASSIC.TTF" id="2_sj7fc"]
+[ext_resource type="AudioStream" uid="uid://bm0ug1s70q61x" path="res://Breakfast-in-Paris(chosic.com).mp3" id="4_aewtj"]
+
+[node name="CustomerScreen" type="Control" unique_id=300017161]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_sj7fc")
+
+[node name="Background" type="TextureRect" parent="." unique_id=749399267]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("1_hjcjn")
+expand_mode = 1
+stretch_mode = 6
+
+[node name="Counter" type="ColorRect" parent="." unique_id=555256158]
+layout_mode = 1
+anchors_preset = 12
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = -294.0
+grow_horizontal = 2
+grow_vertical = 0
+color = Color(0.61745477, 0.61745477, 0.6174547, 1)
+
+[node name="Customer" type="ColorRect" parent="." unique_id=1101369174]
+layout_mode = 0
+offset_left = 121.0
+offset_top = 165.0
+offset_right = 273.0
+offset_bottom = 330.0
+color = Color(0, 0, 0, 1)
+
+[node name="SpeechBubble" type="PanelContainer" parent="." unique_id=1947028081]
+custom_minimum_size = Vector2(300, 80)
+layout_mode = 0
+offset_left = 275.0
+offset_top = 99.0
+offset_right = 418.0
+offset_bottom = 167.0
+
+[node name="OrderText" type="Label" parent="SpeechBubble" unique_id=1907771306]
+unique_name_in_owner = true
+layout_mode = 2
+text = "Order text"
+horizontal_alignment = 1
+autowrap_mode = 3
+
+[node name="Register" type="PanelContainer" parent="." unique_id=2018800549]
+layout_mode = 0
+offset_left = 14.0
+offset_top = 361.0
+offset_right = 451.0
+offset_bottom = 646.0
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Register" unique_id=1138027525]
+layout_mode = 2
+
+[node name="OrderDisplay" type="Label" parent="Register/VBoxContainer" unique_id=259531828]
+unique_name_in_owner = true
+layout_mode = 2
+text = "Order Display"
+horizontal_alignment = 1
+
+[node name="DrinkButtons" type="GridContainer" parent="Register/VBoxContainer" unique_id=1733478875]
+unique_name_in_owner = true
+layout_mode = 2
+columns = 4
+
+[node name="LatteButton" type="Button" parent="Register/VBoxContainer/DrinkButtons" unique_id=486920402]
+custom_minimum_size = Vector2(100, 60.98)
+layout_mode = 2
+text = "Latte"
+
+[node name="AmericanoButton" type="Button" parent="Register/VBoxContainer/DrinkButtons" unique_id=1013791780]
+custom_minimum_size = Vector2(100, 60.98)
+layout_mode = 2
+text = "Americano"
+
+[node name="EspressoButton" type="Button" parent="Register/VBoxContainer/DrinkButtons" unique_id=755031670]
+custom_minimum_size = Vector2(100, 60.98)
+layout_mode = 2
+text = "Espresso"
+
+[node name="HotChocolateButton" type="Button" parent="Register/VBoxContainer/DrinkButtons" unique_id=2022978294]
+custom_minimum_size = Vector2(100, 60.98)
+layout_mode = 2
+text = "Hot Chocolate"
+
+[node name="MochaButton" type="Button" parent="Register/VBoxContainer/DrinkButtons" unique_id=1346808824]
+custom_minimum_size = Vector2(100, 60.98)
+layout_mode = 2
+text = "Mocha"
+
+[node name="TeaButton" type="Button" parent="Register/VBoxContainer/DrinkButtons" unique_id=839359454]
+custom_minimum_size = Vector2(100, 60.98)
+layout_mode = 2
+text = "Tea"
+
+[node name="SyrupButtons" type="GridContainer" parent="Register/VBoxContainer" unique_id=783840515]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, -1.31)
+layout_mode = 2
+columns = 4
+
+[node name="VanillaButton" type="Button" parent="Register/VBoxContainer/SyrupButtons" unique_id=1078407967]
+custom_minimum_size = Vector2(100, 62.185)
+layout_mode = 2
+text = "Vanilla Syrup"
+
+[node name="CaramelButton" type="Button" parent="Register/VBoxContainer/SyrupButtons" unique_id=1731025159]
+custom_minimum_size = Vector2(100, 62.185)
+layout_mode = 2
+text = "Caramel Syrup"
+
+[node name="ActionButtons" type="HBoxContainer" parent="Register/VBoxContainer" unique_id=727127773]
+layout_mode = 2
+
+[node name="ClearButton" type="Button" parent="Register/VBoxContainer/ActionButtons" unique_id=1331429385]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(100, 60.925)
+layout_mode = 2
+text = "Clear"
+
+[node name="ConfirmButton" type="Button" parent="Register/VBoxContainer/ActionButtons" unique_id=267722024]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(100, 60.925)
+layout_mode = 2
+text = "Confirm"
+
+[node name="MoneyLabel" type="Label" parent="." unique_id=388909630]
+unique_name_in_owner = true
+layout_mode = 1
+offset_left = 9.0
+offset_top = -1.0
+offset_right = 89.0
+offset_bottom = 35.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("2_sj7fc")
+theme_override_font_sizes/font_size = 26
+text = "Money: "
+
+[node name="TimeLabel" type="Label" parent="." unique_id=325481698]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -90.0
+offset_bottom = 23.0
+grow_horizontal = 0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("2_sj7fc")
+theme_override_font_sizes/font_size = 26
+text = "Time: "
+
+[node name="BreakfastInParis(chosic_com)" type="AudioStreamPlayer" parent="." unique_id=99935525]
+stream = ExtResource("4_aewtj")
+autoplay = true
