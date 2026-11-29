@@ -7,6 +7,7 @@
 [ext_resource type="Texture2D" uid="uid://cuglponqsbe3" path="res://speed-up-icon.png" id="4_2sm7n"]
 [ext_resource type="Script" uid="uid://f28v7d5ipx60" path="res://slow_button.gd" id="5_mbhss"]
 [ext_resource type="Texture2D" uid="uid://bkn88m5hrdd0t" path="res://coffe-machine.png" id="6_mbhss"]
+[ext_resource type="AudioStream" uid="uid://b86ly2blwands" path="res://dragon-studio-bass-drop-3-390300.mp3" id="6_wuc4g"]
 [ext_resource type="Texture2D" uid="uid://bqhnqc3x6gk2a" path="res://item (21).png" id="8_4vjdn"]
 [ext_resource type="Texture2D" uid="uid://cnkgh8i4mcy3" path="res://chocolate.png" id="9_olphu"]
 [ext_resource type="Texture2D" uid="uid://k4j8b2hjl6wo" path="res://spritesheet_small.png" id="10_wuc4g"]
@@ -155,6 +156,11 @@ offset_right = 53.0
 offset_bottom = 41.0
 theme_override_colors/font_color = Color(0, 0, 0, 1)
 theme_override_fonts/font = ExtResource("3_6bcrr")
+
+[node name="SlowDown" type="AudioStreamPlayer2D" parent="SlowButton" unique_id=103036673]
+unique_name_in_owner = true
+stream = ExtResource("6_wuc4g")
+volume_db = 15.253
 
 [node name="ServeButton" type="Button" parent="." unique_id=1338339603]
 layout_mode = 0
@@ -393,7 +399,7 @@ Hot Chocolate: Chocolate → Milk
 Mocha: Espresso → Chocolate → Milk
 Tea: Tea bag → Water"
 
-[node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="." unique_id=54926851]
+[node name="BackgroundMusic" type="AudioStreamPlayer2D" parent="." unique_id=54926851]
 stream = ExtResource("12_olphu")
 autoplay = true
 parameters/looping = true

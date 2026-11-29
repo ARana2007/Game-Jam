@@ -1,9 +1,10 @@
 extends TextureButton
 
 @onready var cooldown_label = $CooldownLabel
+@onready var slow_down = $SlowDown
 
 func _ready():
-	pressed.connect(GameState.use_slow_time)
+	pressed.connect(_on_pressed)
 
 func _process(_delta):
 	disabled = not GameState.can_slow_time()
@@ -15,3 +16,9 @@ func _process(_delta):
 		modulate = Color.WHITE
 	cooldown_label.visible = disabled
 	cooldown_label.text = str(ceili(GameState.slow_cooldown_left))
+	
+func _on_pressed():
+	if not GameState.can_slow_time():
+		return
+	GameState.use_slow_time()
+	slow_down.play()
