@@ -346,3 +346,26 @@ frame = 2
 position = Vector2(806, 158)
 scale = Vector2(3.21875, 3.21875)
 texture = ExtResource("11_dd2ri")
+
+[node name="ColorRect3" type="ColorRect" parent="." unique_id=1723243703]
+layout_mode = 0
+offset_left = 193.0
+offset_top = 15.0
+offset_right = 473.0
+offset_bottom = 194.0
+color = Color(0.5333979, 0.27752843, 0.16069493, 1)
+
+[node name="Label" type="Label" parent="." unique_id=1670802047]
+layout_mode = 0
+offset_left = 199.0
+offset_top = 11.0
+offset_right = 468.0
+offset_bottom = 190.0
+theme_override_fonts/font = ExtResource("3_6bcrr")
+text = "Recipes - 
+Espresso : Espresso
+Americano : Espresso → Water
+Latte: Espresso → Milk
+Hot Chocolate: Chocolate → Milk
+Mocha: Espresso → Chocolate → Milk
+Tea: Tea bag → Water"

@@ -114,7 +114,7 @@ theme_override_constants/shadow_offset_x = 0
 theme_override_constants/shadow_offset_y = 7
 theme_override_fonts/font = ExtResource("2_fu7sn")
 theme_override_font_sizes/font_size = 98
-text = "Be  Fast!"
+text = "Brew Rush!"
 horizontal_alignment = 1
 vertical_alignment = 1
 
