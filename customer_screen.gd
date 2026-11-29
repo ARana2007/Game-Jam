@@ -8,8 +8,6 @@ const test_mode := false
 
 var entered = {}
 
-var last_customer_sprite := -1
-
 # References to UI elements in the scene for updating orders, money, and timer displays
 @onready var drink_buttons = %DrinkButtons
 @onready var syrup_buttons = %SyrupButtons
@@ -19,6 +17,12 @@ var last_customer_sprite := -1
 @onready var time_label = %TimeLabel
 @onready var options_menu = %OptionsMenu
 @onready var click_sound = %ClickSound
+@onready var customer_sprite = %Customer
+
+const Customer_Sheet = preload("res://character_9-16.png")
+const Sheet_Columns := 12
+const Sheet_Rows := 7
+const Customer_Frames = [1, 4, 7, 10]
 
 func _ready():
 	if not GameState.running:
@@ -56,6 +60,7 @@ func _process(_delta):
 		
 		
 func new_customer():
+	pick_customer_sprite()
 	var drink = Drinks.pick_random()
 	var syrup = "none"
 	
@@ -127,3 +132,23 @@ func _on_options_closed():
 func _play_click():
 	click_sound.pitch_scale = randf_range(0.95, 1.05) # variation in pitch so it doesn't sound repetitive
 	click_sound.play()
+
+func pick_customer_sprite():
+	var index = (GameState.last_customer_sprite + 1) % Customer_Frames.size()
+	GameState.last_customer_sprite = index
+	
+	var frame = Customer_Frames[index]
+	var cell_w = floori(Customer_Sheet.get_width() / float(Sheet_Columns))
+	var cell_h = floori(Customer_Sheet.get_height() / float(Sheet_Rows))
+	var col = frame % Sheet_Columns
+	var row = floori(frame / float(Sheet_Columns))
+	
+	#Creates Atlas Texture which lets us display only a specific section of sprite sheet
+	var atlas = AtlasTexture.new()
+	atlas.atlas = Customer_Sheet
+	atlas.region = Rect2(col * cell_w, row * cell_h, cell_w, cell_h)
+	customer_sprite.texture = atlas
+	
+	
+	
+	

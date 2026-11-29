@@ -111,7 +111,6 @@ max_value = 1.0
 step = 0.05
 value = 1.0
 script = ExtResource("2_07a1d")
-audio_bus_name = "Music"
 
 [node name="FullScreenControl" type="CheckButton" parent="VBoxContainer" unique_id=1735643851]
 layout_mode = 2

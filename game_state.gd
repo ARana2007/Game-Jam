@@ -20,6 +20,8 @@ var made_correctly := true
 var customer_order := {} # customer order
 var entered_order := {} # what is entered on registered
 
+var last_customer_sprite := -1
+
 func start_game():
 	money = 0
 	time_left = game_length
@@ -30,6 +32,7 @@ func start_game():
 	entered_order = {}
 	slow_time_left = 0.0
 	slow_cooldown_left = 0.0
+	last_customer_sprite = -1
 	get_tree().change_scene_to_file("res://CustomerScreen.tscn")
 	
 func _process(delta):

@@ -209,13 +209,14 @@ texture = ExtResource("2_li66d")
 expand_mode = 1
 stretch_mode = 6
 
-[node name="Customer" type="ColorRect" parent="." unique_id=1101369174]
+[node name="Customer" type="TextureRect" parent="." unique_id=1875994934]
+unique_name_in_owner = true
 layout_mode = 0
 offset_left = 121.0
 offset_top = 165.0
 offset_right = 273.0
 offset_bottom = 330.0
-color = Color(0, 0, 0, 1)
+expand_mode = 1
 
 [node name="SpeechBubble" type="PanelContainer" parent="." unique_id=1947028081]
 custom_minimum_size = Vector2(300, 80)
