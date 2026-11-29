@@ -120,9 +120,20 @@ func update_cup_sprite():
 	if cup == ["espresso"]:
 		cup_texture.frame = 1
 	elif cup == ["espresso", "water"]:
+		# americano
 		cup_texture.frame = 2
 	elif cup == ["espresso", "milk"]:
+		# latte
 		cup_texture.frame = 3
+	elif cup == ["tea bag", "water"]:
+		#tea
+		cup_texture.frame = 4
+	elif cup == ["chocolate", "milk"]:
+		# hot chocolate
+		cup_texture.frame = 5
+	elif cup == ["espresso", "chocolate", "milk"]:
+		# mocha
+		cup_texture.frame = 6
 
 func _input(event):
 	if not has_cup:

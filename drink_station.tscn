@@ -217,40 +217,40 @@ offset_right = 61.0
 offset_bottom = -12.0
 text = "Water"
 
-[node name="TeaZone" type="Area2D" parent="." unique_id=1189748088]
+[node name="TeaBagZone" type="Area2D" parent="." unique_id=1189748088]
 position = Vector2(683, 36)
 
-[node name="ColorRect" type="ColorRect" parent="TeaZone" unique_id=534731348]
+[node name="ColorRect" type="ColorRect" parent="TeaBagZone" unique_id=534731348]
 offset_left = 60.0
 offset_top = 47.0
 offset_right = 184.0
 offset_bottom = 168.0
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="TeaZone" unique_id=1383467227]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="TeaBagZone" unique_id=1383467227]
 position = Vector2(122, 108)
 shape = SubResource("RectangleShape2D_vm0ms")
 
-[node name="Label" type="Label" parent="TeaZone" unique_id=1215151084]
+[node name="Label" type="Label" parent="TeaBagZone" unique_id=1215151084]
 offset_left = 94.0
 offset_top = 19.0
 offset_right = 141.0
 offset_bottom = 42.0
 text = "Tea"
 
-[node name="HotChoclateZone" type="Area2D" parent="." unique_id=1775440551]
-position = Vector2(551, 35)
+[node name="ChocolateZone" type="Area2D" parent="." unique_id=1775440551]
+position = Vector2(523, 36)
 
-[node name="ColorRect" type="ColorRect" parent="HotChoclateZone" unique_id=1449151278]
+[node name="ColorRect" type="ColorRect" parent="ChocolateZone" unique_id=1449151278]
 offset_left = 60.0
 offset_top = 47.0
 offset_right = 184.0
 offset_bottom = 168.0
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="HotChoclateZone" unique_id=612466439]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="ChocolateZone" unique_id=612466439]
 position = Vector2(122, 108)
 shape = SubResource("RectangleShape2D_vm0ms")
 
-[node name="Label" type="Label" parent="HotChoclateZone" unique_id=987936713]
+[node name="Label" type="Label" parent="ChocolateZone" unique_id=987936713]
 offset_left = 77.0
 offset_top = 16.0
 offset_right = 177.0
@@ -319,7 +319,7 @@ position = Vector2(65, -36)
 shape = SubResource("RectangleShape2D_2sm7n")
 
 [node name="Sprite2D" type="Sprite2D" parent="Cup" unique_id=857705601]
-position = Vector2(68, -33)
+position = Vector2(58, -30)
 scale = Vector2(4.258, 4)
 texture = ExtResource("3_yp7ie")
 hframes = 4
