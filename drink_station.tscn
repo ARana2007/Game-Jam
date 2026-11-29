@@ -7,13 +7,10 @@
 [ext_resource type="Texture2D" uid="uid://cuglponqsbe3" path="res://speed-up-icon.png" id="4_2sm7n"]
 [ext_resource type="Script" uid="uid://f28v7d5ipx60" path="res://slow_button.gd" id="5_mbhss"]
 [ext_resource type="Texture2D" uid="uid://bkn88m5hrdd0t" path="res://coffe-machine.png" id="6_mbhss"]
-<<<<<<< HEAD
-=======
 [ext_resource type="Texture2D" uid="uid://bqhnqc3x6gk2a" path="res://item (21).png" id="8_4vjdn"]
 [ext_resource type="Texture2D" uid="uid://cnkgh8i4mcy3" path="res://chocolate.png" id="9_olphu"]
 [ext_resource type="Texture2D" uid="uid://k4j8b2hjl6wo" path="res://spritesheet_small.png" id="10_wuc4g"]
 [ext_resource type="Texture2D" uid="uid://k2isfg7ff5h2" path="res://tea-bag.png" id="11_dd2ri"]
->>>>>>> d1a754c489591e905ce514f5f011d018a0da0d53
 
 [sub_resource type="StyleBoxTexture" id="StyleBoxTexture_me3gb"]
 texture = ExtResource("2_2sm7n")
@@ -196,19 +193,8 @@ shape = SubResource("RectangleShape2D_me3gb")
 [node name="WaterZone" type="Area2D" parent="." unique_id=1858053037]
 position = Vector2(709, 297)
 
-<<<<<<< HEAD
-[node name="ColorRect" type="ColorRect" parent="WaterZone" unique_id=2123656508]
-offset_left = -15.0
-offset_top = -10.0
-offset_right = 106.0
-offset_bottom = 114.0
-
-[node name="CollisionShape2D" type="CollisionShape2D" parent="WaterZone" unique_id=600360960]
-position = Vector2(42, 53)
-=======
 [node name="CollisionShape2D" type="CollisionShape2D" parent="WaterZone" unique_id=600360960]
 position = Vector2(29, 37.914063)
->>>>>>> d1a754c489591e905ce514f5f011d018a0da0d53
 shape = SubResource("RectangleShape2D_vjv1g")
 
 [node name="Label" type="Label" parent="WaterZone" unique_id=1441278915]

@@ -390,6 +390,7 @@ text = "Time: "
 [node name="BreakfastInParis(chosic_com)" type="AudioStreamPlayer" parent="." unique_id=99935525]
 stream = ExtResource("4_aewtj")
 autoplay = true
+parameters/looping = true
 
 [node name="SlowButton" type="TextureButton" parent="." unique_id=1387991438]
 layout_mode = 1
