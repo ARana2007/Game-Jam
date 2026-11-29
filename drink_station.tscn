@@ -230,7 +230,7 @@ offset_left = 77.0
 offset_top = 16.0
 offset_right = 177.0
 offset_bottom = 39.0
-text = "Hot Choclate"
+text = "Chocolate"
 
 [node name="CaramelZone" type="Area2D" parent="." unique_id=100870385]
 position = Vector2(924, 240)
