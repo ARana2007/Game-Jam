@@ -71,9 +71,9 @@ func new_customer():
 	GameState.customer_order = {"drink": drink, "syrup": syrup}
 	
 	if syrup == "none":
-		order_text.text = "Hi, can I get a %s please?" %drink
+		order_text.text = "Hi, can I get a  %s  please?" %drink
 	else:
-		order_text.text = "Hi, can I get a %s with %s syrup please?" % [drink, syrup]
+		order_text.text = "Hi, can I get a  %s  with  %s  syrup please?" % [drink, syrup]
 	
 	entered = {"syrup": "none"}
 	_update_display()			

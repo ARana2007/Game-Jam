@@ -3,6 +3,8 @@
 [ext_resource type="Script" uid="uid://bx5730qbluwiq" path="res://end_game.gd" id="1_150j3"]
 [ext_resource type="Texture2D" uid="uid://cwx3fujbm2821" path="res://drink-station-bg.png" id="2_tf8rs"]
 [ext_resource type="FontFile" uid="uid://bu2irctsf4uwy" path="res://ARCADECLASSIC.TTF" id="3_lvmfc"]
+[ext_resource type="AudioStream" uid="uid://chqbipnf7xb3v" path="res://mixkit-game-level-completed-2059.wav" id="4_lvmfc"]
+[ext_resource type="AudioStream" uid="uid://b4f3wiebm46g5" path="res://mixkit-player-losing-or-failing-2042.wav" id="5_h32ra"]
 
 [sub_resource type="StyleBoxTexture" id="StyleBoxTexture_da3m3"]
 texture = ExtResource("2_tf8rs")
@@ -127,3 +129,11 @@ theme_override_styles/pressed = SubResource("StyleBoxFlat_h32ra")
 theme_override_styles/hover = SubResource("StyleBoxFlat_h32ra")
 theme_override_styles/focus = SubResource("StyleBoxEmpty_vm4lo")
 text = "Play  Again"
+
+[node name="WinSound" type="AudioStreamPlayer2D" parent="." unique_id=1383040210]
+unique_name_in_owner = true
+stream = ExtResource("4_lvmfc")
+
+[node name="LoseSound" type="AudioStreamPlayer2D" parent="." unique_id=1274284120]
+unique_name_in_owner = true
+stream = ExtResource("5_h32ra")

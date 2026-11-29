@@ -305,7 +305,7 @@ position = Vector2(65, -36)
 shape = SubResource("RectangleShape2D_2sm7n")
 
 [node name="Sprite2D" type="Sprite2D" parent="Cup" unique_id=857705601]
-position = Vector2(58, -30)
+position = Vector2(65, -36)
 scale = Vector2(4.258, 4)
 texture = ExtResource("3_yp7ie")
 hframes = 4
