@@ -21,5 +21,5 @@ func _on_play_again():
 	GameState.start_game()
 
 func _on_menu():
-	get_tree().change_scene_to_file("res://MainMenu.tscn")
+	get_tree().change_scene_to_file("res://main_menu.tscn")
 	

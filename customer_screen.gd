@@ -15,6 +15,7 @@ var entered = {}
 @onready var order_text = %OrderText
 @onready var money_label = %MoneyLabel
 @onready var time_label = %TimeLabel
+@onready var options_menu = %OptionsMenu
 
 func _ready():
 	if not GameState.running:
@@ -29,6 +30,10 @@ func _ready():
 		
 	%ClearButton.pressed.connect(_on_clear_pressed)
 	%ConfirmButton.pressed.connect(_on_confirm_pressed)
+	
+	options_menu.visible = false
+	options_menu.closed.connect(_on_options_closed)
+	%OptionsButton.pressed.connect(_on_options_pressed)
 	
 	new_customer()
 	
@@ -99,4 +104,11 @@ func _highlight_selected():
 		var selected = value == entered.get("syrup", "none")
 		button.modulate = Color(1, 0.85, 0.4) if selected else Color.WHITE
 		
+func _on_options_pressed():
+	options_menu.visible = true
+	get_tree().paused = true #pauses game
+
+func _on_options_closed():
+	options_menu.visible = false
+	get_tree().paused = false
 		

@@ -1,11 +1,180 @@
 [gd_scene format=3 uid="uid://osoyho7mensn"]
 
-[ext_resource type="Texture2D" uid="uid://bv112m74wenhx" path="res://Plain background.jpg" id="1_hjcjn"]
 [ext_resource type="Script" uid="uid://bde5bu5ejinud" path="res://customer_screen.gd" id="1_sj7fc"]
+[ext_resource type="Texture2D" uid="uid://cnmu2vqewos2a" path="res://counter-bg.png" id="2_li66d"]
 [ext_resource type="FontFile" uid="uid://bu2irctsf4uwy" path="res://ARCADECLASSIC.TTF" id="2_sj7fc"]
 [ext_resource type="AudioStream" uid="uid://bm0ug1s70q61x" path="res://Breakfast-in-Paris(chosic.com).mp3" id="4_aewtj"]
 [ext_resource type="Texture2D" uid="uid://cuglponqsbe3" path="res://speed-up-icon.png" id="5_li66d"]
 [ext_resource type="Script" uid="uid://f28v7d5ipx60" path="res://slow_button.gd" id="6_qa76w"]
+[ext_resource type="PackedScene" uid="uid://bw1he4mvg8j10" path="res://options.tscn" id="7_qa76w"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_tf8rs"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_lvmfc"]
+bg_color = Color(0.35686275, 0.22745098, 0.18039216, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.16470589, 0.101960786, 0.078431375, 1)
+border_blend = true
+corner_radius_top_left = 6
+corner_radius_top_right = 6
+corner_radius_bottom_right = 6
+corner_radius_bottom_left = 6
+shadow_color = Color(0, 0, 0, 0.4)
+shadow_size = 4
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_h32ra"]
+bg_color = Color(0.35686275, 0.22745098, 0.18039216, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_qa76w"]
+bg_color = Color(0.35686275, 0.22745098, 0.18039216, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_li66d"]
+bg_color = Color(0.35686275, 0.22745098, 0.18039216, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.16470589, 0.101960786, 0.078431375, 1)
+border_blend = true
+corner_radius_top_left = 6
+corner_radius_top_right = 6
+corner_radius_bottom_right = 6
+corner_radius_bottom_left = 6
+shadow_color = Color(0, 0, 0, 0.4)
+shadow_size = 4
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_qkv7w"]
+bg_color = Color(0.35686275, 0.22745098, 0.18039216, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.16470589, 0.101960786, 0.078431375, 1)
+border_blend = true
+corner_radius_top_left = 6
+corner_radius_top_right = 6
+corner_radius_bottom_right = 6
+corner_radius_bottom_left = 6
+shadow_color = Color(0, 0, 0, 0.4)
+shadow_size = 4
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_u3dy4"]
+bg_color = Color(0.35686275, 0.22745098, 0.18039216, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.16470589, 0.101960786, 0.078431375, 1)
+border_blend = true
+corner_radius_top_left = 6
+corner_radius_top_right = 6
+corner_radius_bottom_right = 6
+corner_radius_bottom_left = 6
+shadow_color = Color(0, 0, 0, 0.4)
+shadow_size = 4
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_j480x"]
+bg_color = Color(0.35686275, 0.22745098, 0.18039216, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.16470589, 0.101960786, 0.078431375, 1)
+border_blend = true
+corner_radius_top_left = 6
+corner_radius_top_right = 6
+corner_radius_bottom_right = 6
+corner_radius_bottom_left = 6
+shadow_color = Color(0, 0, 0, 0.4)
+shadow_size = 4
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_0diev"]
+bg_color = Color(0.35686275, 0.22745098, 0.18039216, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.16470589, 0.101960786, 0.078431375, 1)
+border_blend = true
+corner_radius_top_left = 6
+corner_radius_top_right = 6
+corner_radius_bottom_right = 6
+corner_radius_bottom_left = 6
+shadow_color = Color(0, 0, 0, 0.4)
+shadow_size = 4
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_dibs5"]
+bg_color = Color(0.70829225, 0.58431274, 0.41656846, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.50980395, 0.40784314, 0.26666668, 1)
+border_blend = true
+corner_radius_top_left = 6
+corner_radius_top_right = 6
+corner_radius_bottom_right = 6
+corner_radius_bottom_left = 6
+shadow_color = Color(0, 0, 0, 0.4)
+shadow_size = 4
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_q6grm"]
+bg_color = Color(0.70980394, 0.58431375, 0.41568628, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.50980395, 0.40784314, 0.26666668, 1)
+corner_radius_top_left = 6
+corner_radius_top_right = 6
+corner_radius_bottom_right = 6
+corner_radius_bottom_left = 6
+shadow_color = Color(0, 0, 0, 0.4)
+shadow_size = 4
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_3s24o"]
+bg_color = Color(0.8, 0.24313726, 0.23529412, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.63237166, 0.17067549, 0.16790512, 1)
+corner_radius_top_left = 6
+corner_radius_top_right = 6
+corner_radius_bottom_right = 6
+corner_radius_bottom_left = 6
+shadow_color = Color(0, 0, 0, 0.4)
+shadow_size = 4
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_tym5l"]
+bg_color = Color(0.91764706, 0.6509804, 0.14117648, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.754916, 0.5286158, 0.076205514, 1)
+border_blend = true
+corner_radius_top_left = 6
+corner_radius_top_right = 6
+corner_radius_bottom_right = 6
+corner_radius_bottom_left = 6
+shadow_color = Color(0, 0, 0, 0.4)
+shadow_size = 4
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_yebpk"]
+bg_color = Color(0.75494474, 0.53917, 0.223214, 1)
+border_color = Color(0.5033433, 0.3505855, 0.12456592, 1)
+corner_radius_top_left = 16
+corner_radius_top_right = 16
+corner_radius_bottom_right = 16
+corner_radius_bottom_left = 16
+shadow_size = 5
+shadow_offset = Vector2(0, 3.41)
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_qkv7w"]
 
 [node name="CustomerScreen" type="Control" unique_id=300017161]
 layout_mode = 3
@@ -23,20 +192,9 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
-texture = ExtResource("1_hjcjn")
+texture = ExtResource("2_li66d")
 expand_mode = 1
 stretch_mode = 6
-
-[node name="Counter" type="ColorRect" parent="." unique_id=555256158]
-layout_mode = 1
-anchors_preset = 12
-anchor_top = 1.0
-anchor_right = 1.0
-anchor_bottom = 1.0
-offset_top = -294.0
-grow_horizontal = 2
-grow_vertical = 0
-color = Color(0.61745477, 0.61745477, 0.6174547, 1)
 
 [node name="Customer" type="ColorRect" parent="." unique_id=1101369174]
 layout_mode = 0
@@ -57,6 +215,7 @@ offset_bottom = 167.0
 [node name="OrderText" type="Label" parent="SpeechBubble" unique_id=1907771306]
 unique_name_in_owner = true
 layout_mode = 2
+theme_override_fonts/font = ExtResource("2_sj7fc")
 text = "Order text"
 horizontal_alignment = 1
 autowrap_mode = 3
@@ -67,6 +226,7 @@ offset_left = 14.0
 offset_top = 361.0
 offset_right = 451.0
 offset_bottom = 646.0
+theme_override_styles/panel = SubResource("StyleBoxEmpty_tf8rs")
 
 [node name="VBoxContainer" type="VBoxContainer" parent="Register" unique_id=1138027525]
 layout_mode = 2
@@ -74,73 +234,113 @@ layout_mode = 2
 [node name="OrderDisplay" type="Label" parent="Register/VBoxContainer" unique_id=259531828]
 unique_name_in_owner = true
 layout_mode = 2
+theme_override_fonts/font = ExtResource("2_sj7fc")
 text = "Order Display"
 horizontal_alignment = 1
 
 [node name="DrinkButtons" type="GridContainer" parent="Register/VBoxContainer" unique_id=1733478875]
 unique_name_in_owner = true
 layout_mode = 2
+theme_override_constants/h_separation = 6
+theme_override_constants/v_separation = 6
 columns = 4
 
 [node name="LatteButton" type="Button" parent="Register/VBoxContainer/DrinkButtons" unique_id=486920402]
 custom_minimum_size = Vector2(100, 60.98)
 layout_mode = 2
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/icon_pressed_color = Color(0.47843137, 0.3019608, 0.20392157, 1)
+theme_override_colors/icon_hover_color = Color(0.35686275, 0.22745098, 0.18039216, 1)
+theme_override_fonts/font = ExtResource("2_sj7fc")
+theme_override_styles/normal = SubResource("StyleBoxFlat_lvmfc")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_h32ra")
+theme_override_styles/hover = SubResource("StyleBoxFlat_qa76w")
 text = "Latte"
 
 [node name="AmericanoButton" type="Button" parent="Register/VBoxContainer/DrinkButtons" unique_id=1013791780]
 custom_minimum_size = Vector2(100, 60.98)
 layout_mode = 2
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_fonts/font = ExtResource("2_sj7fc")
+theme_override_styles/normal = SubResource("StyleBoxFlat_li66d")
 text = "Americano"
 
 [node name="EspressoButton" type="Button" parent="Register/VBoxContainer/DrinkButtons" unique_id=755031670]
 custom_minimum_size = Vector2(100, 60.98)
 layout_mode = 2
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_fonts/font = ExtResource("2_sj7fc")
+theme_override_styles/normal = SubResource("StyleBoxFlat_qkv7w")
 text = "Espresso"
 
 [node name="HotChocolateButton" type="Button" parent="Register/VBoxContainer/DrinkButtons" unique_id=2022978294]
 custom_minimum_size = Vector2(100, 60.98)
 layout_mode = 2
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_fonts/font = ExtResource("2_sj7fc")
+theme_override_styles/normal = SubResource("StyleBoxFlat_u3dy4")
 text = "Hot Chocolate"
 
 [node name="MochaButton" type="Button" parent="Register/VBoxContainer/DrinkButtons" unique_id=1346808824]
 custom_minimum_size = Vector2(100, 60.98)
 layout_mode = 2
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_fonts/font = ExtResource("2_sj7fc")
+theme_override_styles/normal = SubResource("StyleBoxFlat_j480x")
 text = "Mocha"
 
 [node name="TeaButton" type="Button" parent="Register/VBoxContainer/DrinkButtons" unique_id=839359454]
 custom_minimum_size = Vector2(100, 60.98)
 layout_mode = 2
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_fonts/font = ExtResource("2_sj7fc")
+theme_override_styles/normal = SubResource("StyleBoxFlat_0diev")
 text = "Tea"
 
 [node name="SyrupButtons" type="GridContainer" parent="Register/VBoxContainer" unique_id=783840515]
 unique_name_in_owner = true
 custom_minimum_size = Vector2(0, -1.31)
 layout_mode = 2
+theme_override_constants/h_separation = 4
+theme_override_constants/v_separation = 6
 columns = 4
 
 [node name="VanillaButton" type="Button" parent="Register/VBoxContainer/SyrupButtons" unique_id=1078407967]
 custom_minimum_size = Vector2(100, 62.185)
 layout_mode = 2
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_fonts/font = ExtResource("2_sj7fc")
+theme_override_styles/normal = SubResource("StyleBoxFlat_dibs5")
 text = "Vanilla Syrup"
 
 [node name="CaramelButton" type="Button" parent="Register/VBoxContainer/SyrupButtons" unique_id=1731025159]
 custom_minimum_size = Vector2(100, 62.185)
 layout_mode = 2
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_fonts/font = ExtResource("2_sj7fc")
+theme_override_styles/normal = SubResource("StyleBoxFlat_q6grm")
 text = "Caramel Syrup"
 
 [node name="ActionButtons" type="HBoxContainer" parent="Register/VBoxContainer" unique_id=727127773]
 layout_mode = 2
+theme_override_constants/separation = 188
 
 [node name="ClearButton" type="Button" parent="Register/VBoxContainer/ActionButtons" unique_id=1331429385]
 unique_name_in_owner = true
 custom_minimum_size = Vector2(100, 60.925)
 layout_mode = 2
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_fonts/font = ExtResource("2_sj7fc")
+theme_override_styles/normal = SubResource("StyleBoxFlat_3s24o")
 text = "Clear"
 
 [node name="ConfirmButton" type="Button" parent="Register/VBoxContainer/ActionButtons" unique_id=267722024]
 unique_name_in_owner = true
 custom_minimum_size = Vector2(100, 60.925)
 layout_mode = 2
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_fonts/font = ExtResource("2_sj7fc")
+theme_override_styles/normal = SubResource("StyleBoxFlat_tym5l")
 text = "Confirm"
 
 [node name="MoneyLabel" type="Label" parent="." unique_id=388909630]
@@ -158,12 +358,14 @@ text = "Money: "
 [node name="TimeLabel" type="Label" parent="." unique_id=325481698]
 unique_name_in_owner = true
 layout_mode = 1
-anchors_preset = 1
-anchor_left = 1.0
-anchor_right = 1.0
-offset_left = -90.0
-offset_bottom = 23.0
-grow_horizontal = 0
+anchors_preset = 4
+anchor_top = 0.5
+anchor_bottom = 0.5
+offset_left = 9.0
+offset_top = -280.0
+offset_right = 99.0
+offset_bottom = -244.0
+grow_vertical = 2
 theme_override_colors/font_color = Color(0, 0, 0, 1)
 theme_override_fonts/font = ExtResource("2_sj7fc")
 theme_override_font_sizes/font_size = 26
@@ -192,3 +394,30 @@ offset_right = 53.0
 offset_bottom = 41.0
 theme_override_colors/font_color = Color(0, 0, 0, 1)
 theme_override_fonts/font = ExtResource("2_sj7fc")
+
+[node name="OptionsButton" type="Button" parent="." unique_id=1912490174]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 1014.0
+offset_top = 12.0
+offset_right = 1128.0
+offset_bottom = 55.0
+size_flags_vertical = 3
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("2_sj7fc")
+theme_override_font_sizes/font_size = 26
+theme_override_styles/normal = SubResource("StyleBoxFlat_yebpk")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_yebpk")
+theme_override_styles/hover = SubResource("StyleBoxFlat_yebpk")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_qkv7w")
+text = "Options"
+
+[node name="OptionsMenu" parent="." unique_id=1818385733 instance=ExtResource("7_qa76w")]
+unique_name_in_owner = true
+process_mode = 2
+visible = false
+layout_mode = 1
+offset_left = -376.25
+offset_top = -226.5
+offset_right = 376.25
+offset_bottom = 226.5
