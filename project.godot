@@ -11,8 +11,12 @@ config_version=5
 [application]
 
 config/name="New Game Project"
-run/main_scene="uid://cjnwn6wx0ddx7"
+run/main_scene="uid://d1iductknuh4t"
 config/features=PackedStringArray("4.7", "Forward Plus")
+
+[audio]
+
+buses/default_bus_layout="uid://dvfwapqiqvh8b"
 
 [autoload]
 

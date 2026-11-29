@@ -10,7 +10,7 @@ func _ready():
 		result_label.modulate = Color(0.5, 1, 0.5)
 	else:
 		result_label.text = "Time's Up: Shift Failed"
-		result_label.text = Color(1, 0.5, 0.5)
+		result_label.modulate = Color(1, 0.5, 0.5)
 	
 	money_label.text = "Earned £%d / £%d" % [GameState.money, GameState.target_money]
 	

@@ -33,7 +33,7 @@ func _ready():
 	new_customer()
 	
 func _process(_delta):
-	money_label.text = "MONEY: £%d / £%d" % [GameState.money, GameState.target_money]
+	money_label.text = "MONEY: £%d / %d" % [GameState.money, GameState.target_money]
 	time_label.text = "TIME: " + GameState._get_time_string()
 	time_label.modulate = Color.RED if GameState.time_left <= 10 else Color.WHITE
 		

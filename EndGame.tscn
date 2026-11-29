@@ -67,18 +67,21 @@ grow_horizontal = 2
 grow_vertical = 2
 
 [node name="ResultLabel" type="Label" parent="Background/Panel/VBoxContainer" unique_id=62031442]
+unique_name_in_owner = true
 layout_mode = 2
 theme_override_fonts/font = ExtResource("3_lvmfc")
 theme_override_font_sizes/font_size = 27
 text = "Result: "
 
 [node name="MoneyLabel" type="Label" parent="Background/Panel/VBoxContainer" unique_id=2105100115]
+unique_name_in_owner = true
 layout_mode = 2
 theme_override_fonts/font = ExtResource("3_lvmfc")
 theme_override_font_sizes/font_size = 27
 text = "Money  Earnt: "
 
-[node name="MainMenuButton" type="Button" parent="Background/Panel" unique_id=1720873099]
+[node name="MenuButton" type="Button" parent="Background/Panel" unique_id=1720873099]
+unique_name_in_owner = true
 layout_mode = 1
 anchors_preset = 8
 anchor_left = 0.5
@@ -102,6 +105,7 @@ theme_override_styles/focus = SubResource("StyleBoxEmpty_vm4lo")
 text = "Main  Menu"
 
 [node name="PlayAgainButton" type="Button" parent="Background/Panel" unique_id=101592148]
+unique_name_in_owner = true
 layout_mode = 1
 anchors_preset = 8
 anchor_left = 0.5
