@@ -16,6 +16,7 @@ var entered = {}
 @onready var money_label = %MoneyLabel
 @onready var time_label = %TimeLabel
 @onready var options_menu = %OptionsMenu
+@onready var click_sound = %ClickSound
 
 func _ready():
 	if not GameState.running:
@@ -34,6 +35,15 @@ func _ready():
 	options_menu.visible = false
 	options_menu.closed.connect(_on_options_closed)
 	%OptionsButton.pressed.connect(_on_options_pressed)
+	
+	var all_buttons = []
+	all_buttons.append_array(drink_buttons.get_children())
+	all_buttons.append_array(syrup_buttons.get_children())
+	all_buttons.append(%ClearButton)
+	all_buttons.append(%ConfirmButton)
+	
+	for button in all_buttons:
+		button.pressed.connect(_play_click)
 	
 	new_customer()
 	
@@ -111,4 +121,7 @@ func _on_options_pressed():
 func _on_options_closed():
 	options_menu.visible = false
 	get_tree().paused = false
-		
+
+func _play_click():
+	click_sound.pitch_scale = randf_range(0.95, 1.05) # variation in pitch so it doesn't sound repetitive
+	click_sound.play()

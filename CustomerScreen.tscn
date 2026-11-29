@@ -7,6 +7,19 @@
 [ext_resource type="Texture2D" uid="uid://cuglponqsbe3" path="res://speed-up-icon.png" id="5_li66d"]
 [ext_resource type="Script" uid="uid://f28v7d5ipx60" path="res://slow_button.gd" id="6_qa76w"]
 [ext_resource type="PackedScene" uid="uid://bw1he4mvg8j10" path="res://options.tscn" id="7_qa76w"]
+[ext_resource type="AudioStream" uid="uid://g6hg5dmed1r4" path="res://dragon-studio-button-press-382713.mp3" id="8_yebpk"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_uet7j"]
+bg_color = Color(0.9607843, 0.9019608, 0.8156863, 1)
+border_width_left = 4
+border_width_top = 4
+border_width_right = 4
+border_width_bottom = 4
+border_color = Color(0.22745098, 0.14117648, 0.101960786, 1)
+corner_radius_top_left = 4
+corner_radius_top_right = 4
+corner_radius_bottom_right = 4
+corner_radius_bottom_left = 4
 
 [sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_tf8rs"]
 
@@ -211,10 +224,12 @@ offset_left = 275.0
 offset_top = 99.0
 offset_right = 418.0
 offset_bottom = 167.0
+theme_override_styles/panel = SubResource("StyleBoxFlat_uet7j")
 
 [node name="OrderText" type="Label" parent="SpeechBubble" unique_id=1907771306]
 unique_name_in_owner = true
 layout_mode = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
 theme_override_fonts/font = ExtResource("2_sj7fc")
 text = "Order text"
 horizontal_alignment = 1
@@ -376,11 +391,17 @@ stream = ExtResource("4_aewtj")
 autoplay = true
 
 [node name="SlowButton" type="TextureButton" parent="." unique_id=1387991438]
-layout_mode = 0
-offset_left = 902.0
-offset_top = 3.0
-offset_right = 966.0
-offset_bottom = 67.0
+layout_mode = 1
+anchors_preset = 6
+anchor_left = 1.0
+anchor_top = 0.5
+anchor_right = 1.0
+anchor_bottom = 0.5
+offset_left = -64.0
+offset_top = -119.0
+offset_bottom = -55.0
+grow_horizontal = 0
+grow_vertical = 2
 texture_normal = ExtResource("5_li66d")
 ignore_texture_size = true
 stretch_mode = 5
@@ -397,11 +418,13 @@ theme_override_fonts/font = ExtResource("2_sj7fc")
 
 [node name="OptionsButton" type="Button" parent="." unique_id=1912490174]
 unique_name_in_owner = true
-layout_mode = 0
-offset_left = 1014.0
-offset_top = 12.0
-offset_right = 1128.0
-offset_bottom = 55.0
+layout_mode = 1
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -114.0
+offset_bottom = 43.0
+grow_horizontal = 0
 size_flags_vertical = 3
 theme_override_colors/font_color = Color(0, 0, 0, 1)
 theme_override_fonts/font = ExtResource("2_sj7fc")
@@ -421,3 +444,7 @@ offset_left = -376.25
 offset_top = -226.5
 offset_right = 376.25
 offset_bottom = 226.5
+
+[node name="ClickSound" type="AudioStreamPlayer2D" parent="." unique_id=108839301]
+unique_name_in_owner = true
+stream = ExtResource("8_yebpk")

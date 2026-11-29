@@ -120,18 +120,11 @@ vertical_alignment = 1
 
 [node name="Options" parent="." unique_id=1818385733 instance=ExtResource("4_glbon")]
 visible = false
-layout_mode = 0
-anchors_preset = 0
-anchor_left = 0.0
-anchor_top = 0.0
-anchor_right = 0.0
-anchor_bottom = 0.0
-offset_left = 0.0
-offset_top = 0.0
-offset_right = 806.0
-offset_bottom = 509.0
-grow_horizontal = 1
-grow_vertical = 1
+layout_mode = 1
+offset_left = -403.0
+offset_top = -254.5
+offset_right = 403.0
+offset_bottom = 254.5
 
 [node name="BreakfastInParis(chosic_com)" type="AudioStreamPlayer" parent="." unique_id=1741265902]
 stream = ExtResource("4_jix8l")

@@ -15,11 +15,34 @@ var current_syrup := ""
 var cup: Array = []
 var has_cup := false
 
+const POUR_SOUNDS = {
+	"espresso": preload("res://freesound_community-pour-hot-water-in-cup-104070.mp3"),
+	"milk": preload("res://dragon-studio-espresso-machine-steaming-milk-494316.mp3"),
+	"water": preload("res://freesound_community-pour-hot-water-in-cup-104070.mp3"),
+	#"chocolate": preload(""),
+	#"vanilla": preload(""),
+	#"caramel":preload(""),
+}
+
+const POUR_LENGTHS = {
+	"espresso": 1.0,
+	"milk": 0.8,
+	"water": 1.0,
+	#"chocolate": 0.6,
+	#"vanilla": 0.4,
+	#"caramel": 0.4,
+}
+const FADE_TIME := 0.15
+const POUR_BASE_DB := 0.0
+
+var pour_tween: Tween
+
 @onready var order_label = $OrderLabel
 @onready var cup_label = $CupLabel
 @onready var money_label = $MoneyLabel
 @onready var cup_texture = $Cup/Sprite2D
 @onready var cup_area = $Cup
+@onready var pour_player = $PourSound
 var dragging := false
 var drag_offset := Vector2.ZERO
 var cup_start_pos := Vector2.ZERO
@@ -66,6 +89,7 @@ func add_ingredient(ingredient: String):
 	if not has_cup:
 		return  # can't pour without a cup!
 	cup.append(ingredient)
+	play_pour(ingredient)
 	update_labels()
 	update_cup_sprite()
 
@@ -138,3 +162,26 @@ func drop_cup():
 			"TeaBagZone":
 				add_ingredient("tea bag")
 	cup_area.position = cup_start_pos  # snap back
+	
+func play_pour(ingredient: String):
+	if not POUR_SOUNDS.has(ingredient):
+		return
+	
+	if pour_tween:
+		pour_tween.kill()
+		
+	var length = POUR_LENGTHS.get(ingredient, 1.0)
+	
+	pour_player.volume_db = POUR_BASE_DB
+	pour_player.stream = POUR_SOUNDS[ingredient]
+	pour_player.play()
+	
+	pour_tween = create_tween()
+	pour_tween.tween_interval(max(length - FADE_TIME, 0.0))
+	pour_tween.tween_property(pour_player, "volume_db", -40.0, FADE_TIME)
+	pour_tween.tween_callback(pour_player.stop)
+		
+		
+		
+		
+		

@@ -118,6 +118,7 @@ layout_mode = 2
 theme_override_fonts/font = ExtResource("1_ao2gm")
 theme_override_font_sizes/font_size = 22
 theme_override_colors/button_checked_color = Color(0.7529412, 0.5372549, 0.22352941, 1)
+button_pressed = true
 text = "FullScreen"
 script = ExtResource("3_p8250")
 
