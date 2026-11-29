@@ -11,6 +11,7 @@
 [ext_resource type="Texture2D" uid="uid://cnkgh8i4mcy3" path="res://chocolate.png" id="9_olphu"]
 [ext_resource type="Texture2D" uid="uid://k4j8b2hjl6wo" path="res://spritesheet_small.png" id="10_wuc4g"]
 [ext_resource type="Texture2D" uid="uid://k2isfg7ff5h2" path="res://tea-bag.png" id="11_dd2ri"]
+[ext_resource type="AudioStream" uid="uid://bykc50g2kejsc" path="res://purrple-cat-green-tea(chosic.com).mp3" id="12_olphu"]
 
 [sub_resource type="StyleBoxTexture" id="StyleBoxTexture_me3gb"]
 texture = ExtResource("2_2sm7n")
@@ -198,10 +199,10 @@ position = Vector2(29, 37.914063)
 shape = SubResource("RectangleShape2D_vjv1g")
 
 [node name="Label" type="Label" parent="WaterZone" unique_id=1441278915]
-offset_left = 14.0
-offset_top = -35.0
-offset_right = 61.0
-offset_bottom = -12.0
+offset_left = 5.0
+offset_top = -64.0
+offset_right = 52.0
+offset_bottom = -41.0
 text = "Water"
 
 [node name="TeaBagZone" type="Area2D" parent="." unique_id=1189748088]
@@ -369,3 +370,8 @@ Latte: Espresso → Milk
 Hot Chocolate: Chocolate → Milk
 Mocha: Espresso → Chocolate → Milk
 Tea: Tea bag → Water"
+
+[node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="." unique_id=54926851]
+stream = ExtResource("12_olphu")
+autoplay = true
+parameters/looping = true
