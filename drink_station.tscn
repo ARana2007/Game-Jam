@@ -184,12 +184,29 @@ position = Vector2(285, 305)
 position = Vector2(141, 43)
 shape = SubResource("RectangleShape2D_odmig")
 
+[node name="Label" type="Label" parent="EspressoZone" unique_id=1392464108]
+offset_left = 101.0
+offset_top = -82.0
+offset_right = 172.0
+offset_bottom = -63.0
+rotation = -7.9632264e-05
+theme_override_fonts/font = ExtResource("3_6bcrr")
+text = "Espresso"
+
 [node name="MilkZone" type="Area2D" parent="." unique_id=347473657]
 position = Vector2(493, 302)
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="MilkZone" unique_id=986883256]
 position = Vector2(61.958984, 46.58203)
 shape = SubResource("RectangleShape2D_me3gb")
+
+[node name="Label" type="Label" parent="MilkZone" unique_id=424112101]
+offset_left = 46.0
+offset_top = -78.0
+offset_right = 83.0
+offset_bottom = -59.0
+theme_override_fonts/font = ExtResource("3_6bcrr")
+text = "Milk"
 
 [node name="WaterZone" type="Area2D" parent="." unique_id=1858053037]
 position = Vector2(709, 297)
@@ -203,6 +220,7 @@ offset_left = 5.0
 offset_top = -64.0
 offset_right = 52.0
 offset_bottom = -41.0
+theme_override_fonts/font = ExtResource("3_6bcrr")
 text = "Water"
 
 [node name="TeaBagZone" type="Area2D" parent="." unique_id=1189748088]
@@ -213,10 +231,11 @@ position = Vector2(122, 108)
 shape = SubResource("RectangleShape2D_vm0ms")
 
 [node name="Label" type="Label" parent="TeaBagZone" unique_id=1215151084]
-offset_left = 94.0
+offset_left = 108.0
 offset_top = 19.0
-offset_right = 141.0
+offset_right = 155.0
 offset_bottom = 42.0
+theme_override_fonts/font = ExtResource("3_6bcrr")
 text = "Tea"
 
 [node name="ChocolateZone" type="Area2D" parent="." unique_id=1775440551]
@@ -227,10 +246,11 @@ position = Vector2(122, 108)
 shape = SubResource("RectangleShape2D_vm0ms")
 
 [node name="Label" type="Label" parent="ChocolateZone" unique_id=987936713]
-offset_left = 77.0
-offset_top = 16.0
-offset_right = 177.0
-offset_bottom = 39.0
+offset_left = 83.0
+offset_top = 19.0
+offset_right = 183.0
+offset_bottom = 42.0
+theme_override_fonts/font = ExtResource("3_6bcrr")
 text = "Chocolate"
 
 [node name="CaramelZone" type="Area2D" parent="." unique_id=100870385]
@@ -241,10 +261,11 @@ position = Vector2(122, 108)
 shape = SubResource("RectangleShape2D_vm0ms")
 
 [node name="Label" type="Label" parent="CaramelZone" unique_id=1074882499]
-offset_left = 77.0
-offset_top = 16.0
-offset_right = 177.0
-offset_bottom = 39.0
+offset_left = 92.0
+offset_top = 25.0
+offset_right = 192.0
+offset_bottom = 48.0
+theme_override_fonts/font = ExtResource("3_6bcrr")
 text = "Caramel"
 
 [node name="VanillaZone" type="Area2D" parent="." unique_id=290478892]
@@ -255,10 +276,11 @@ position = Vector2(122, 108)
 shape = SubResource("RectangleShape2D_vm0ms")
 
 [node name="Label" type="Label" parent="VanillaZone" unique_id=329776619]
-offset_left = 77.0
-offset_top = 16.0
-offset_right = 177.0
-offset_bottom = 39.0
+offset_left = 89.0
+offset_top = 24.0
+offset_right = 189.0
+offset_bottom = 47.0
+theme_override_fonts/font = ExtResource("3_6bcrr")
 text = "Vanilla"
 
 [node name="BinZone" type="Area2D" parent="." unique_id=1147197674]
