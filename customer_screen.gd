@@ -8,6 +8,8 @@ const test_mode := false
 
 var entered = {}
 
+var last_customer_sprite := -1
+
 # References to UI elements in the scene for updating orders, money, and timer displays
 @onready var drink_buttons = %DrinkButtons
 @onready var syrup_buttons = %SyrupButtons

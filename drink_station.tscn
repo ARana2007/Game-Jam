@@ -6,6 +6,7 @@
 [ext_resource type="Texture2D" uid="uid://bfvrn2pflrrkb" path="res://coffee-sprite-sheet-1.png" id="3_yp7ie"]
 [ext_resource type="Texture2D" uid="uid://cuglponqsbe3" path="res://speed-up-icon.png" id="4_2sm7n"]
 [ext_resource type="Script" uid="uid://f28v7d5ipx60" path="res://slow_button.gd" id="5_mbhss"]
+[ext_resource type="Texture2D" uid="uid://bqhnqc3x6gk2a" path="res://item (21).png" id="6_mbhss"]
 
 [sub_resource type="StyleBoxTexture" id="StyleBoxTexture_me3gb"]
 texture = ExtResource("2_2sm7n")
@@ -189,44 +190,55 @@ text = "Espresso"
 position = Vector2(493, 302)
 
 [node name="ColorRect" type="ColorRect" parent="MilkZone" unique_id=1287589191]
-offset_left = 33.0
-offset_top = 27.0
-offset_right = 214.0
-offset_bottom = 205.0
+offset_left = 32.0
+offset_top = -10.0
+offset_right = 213.0
+offset_bottom = 168.0
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="MilkZone" unique_id=986883256]
-position = Vector2(124, 116)
+position = Vector2(123, 76)
 shape = SubResource("RectangleShape2D_me3gb")
 
 [node name="Label" type="Label" parent="MilkZone" unique_id=1358032918]
-offset_left = 98.0
-offset_right = 138.0
-offset_bottom = 23.0
+offset_left = 97.0
+offset_top = -39.0
+offset_right = 137.0
+offset_bottom = -16.0
 text = "Milk"
 
 [node name="WaterZone" type="Area2D" parent="." unique_id=1858053037]
 position = Vector2(709, 297)
 
 [node name="ColorRect" type="ColorRect" parent="WaterZone" unique_id=2123656508]
+visible = false
 offset_left = 33.0
 offset_top = 27.0
 offset_right = 214.0
 offset_bottom = 205.0
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="WaterZone" unique_id=600360960]
-position = Vector2(124, 116)
+position = Vector2(123, 81)
 shape = SubResource("RectangleShape2D_me3gb")
 
 [node name="Label" type="Label" parent="WaterZone" unique_id=1441278915]
 offset_left = 89.0
+offset_top = -34.0
 offset_right = 136.0
-offset_bottom = 23.0
+offset_bottom = -11.0
 text = "Water"
+
+[node name="WaterDispenser" type="TextureRect" parent="WaterZone" unique_id=653507473]
+offset_left = 72.0
+offset_top = -5.0
+offset_right = 167.0
+offset_bottom = 136.0
+texture = ExtResource("6_mbhss")
 
 [node name="BinZone" type="Area2D" parent="." unique_id=1147197674]
 position = Vector2(923, 292)
 
 [node name="ColorRect" type="ColorRect" parent="BinZone" unique_id=718437079]
+visible = false
 offset_left = -13.0
 offset_top = 210.0
 offset_right = 162.0
