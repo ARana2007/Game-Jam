@@ -6,11 +6,11 @@
 [ext_resource type="Texture2D" uid="uid://bfvrn2pflrrkb" path="res://coffee-sprite-sheet-1.png" id="3_yp7ie"]
 [ext_resource type="Texture2D" uid="uid://cuglponqsbe3" path="res://speed-up-icon.png" id="4_2sm7n"]
 [ext_resource type="Script" uid="uid://f28v7d5ipx60" path="res://slow_button.gd" id="5_mbhss"]
-<<<<<<< HEAD
-[ext_resource type="Texture2D" uid="uid://bqhnqc3x6gk2a" path="res://item (21).png" id="6_mbhss"]
-=======
 [ext_resource type="Texture2D" uid="uid://bkn88m5hrdd0t" path="res://coffe-machine.png" id="6_mbhss"]
->>>>>>> 66a65979b5b09b7235e9b0fb13d2ef07eab87439
+[ext_resource type="Texture2D" uid="uid://bqhnqc3x6gk2a" path="res://item (21).png" id="8_4vjdn"]
+[ext_resource type="Texture2D" uid="uid://cnkgh8i4mcy3" path="res://chocolate.png" id="9_olphu"]
+[ext_resource type="Texture2D" uid="uid://k4j8b2hjl6wo" path="res://spritesheet_small.png" id="10_wuc4g"]
+[ext_resource type="Texture2D" uid="uid://k2isfg7ff5h2" path="res://tea-bag.png" id="11_dd2ri"]
 
 [sub_resource type="StyleBoxTexture" id="StyleBoxTexture_me3gb"]
 texture = ExtResource("2_2sm7n")
@@ -45,13 +45,13 @@ size = Vector2(131.34375, 123.3125)
 size = Vector2(117.91797, 121.16406)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_vjv1g"]
-size = Vector2(128.67188, 123.65625)
+size = Vector2(100, 153.82813)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_vm0ms"]
 size = Vector2(128.67188, 123.65625)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_4vjdn"]
-size = Vector2(128.67188, 123.65625)
+size = Vector2(172, 150)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_2sm7n"]
 size = Vector2(112, 64)
@@ -144,7 +144,7 @@ offset_bottom = 251.0
 theme_override_colors/font_color = Color(0, 0, 0, 1)
 theme_override_fonts/font = ExtResource("3_6bcrr")
 theme_override_styles/normal = SubResource("StyleBoxFlat_2sm7n")
-text = "Cup Button"
+text = "Get A Cup "
 
 [node name="SlowButton" type="TextureButton" parent="." unique_id=214101483]
 layout_mode = 0
@@ -197,66 +197,15 @@ shape = SubResource("RectangleShape2D_odmig")
 [node name="MilkZone" type="Area2D" parent="." unique_id=347473657]
 position = Vector2(493, 302)
 
-<<<<<<< HEAD
-[node name="ColorRect" type="ColorRect" parent="MilkZone" unique_id=1287589191]
-offset_left = 32.0
-offset_top = -10.0
-offset_right = 213.0
-offset_bottom = 168.0
-
-[node name="CollisionShape2D" type="CollisionShape2D" parent="MilkZone" unique_id=986883256]
-position = Vector2(123, 76)
-shape = SubResource("RectangleShape2D_me3gb")
-
-[node name="Label" type="Label" parent="MilkZone" unique_id=1358032918]
-offset_left = 97.0
-offset_top = -39.0
-offset_right = 137.0
-offset_bottom = -16.0
-text = "Milk"
-
-=======
 [node name="CollisionShape2D" type="CollisionShape2D" parent="MilkZone" unique_id=986883256]
 position = Vector2(61.958984, 46.58203)
 shape = SubResource("RectangleShape2D_me3gb")
 
->>>>>>> 66a65979b5b09b7235e9b0fb13d2ef07eab87439
 [node name="WaterZone" type="Area2D" parent="." unique_id=1858053037]
 position = Vector2(709, 297)
 
-[node name="ColorRect" type="ColorRect" parent="WaterZone" unique_id=2123656508]
-<<<<<<< HEAD
-visible = false
-offset_left = 33.0
-offset_top = 27.0
-offset_right = 214.0
-offset_bottom = 205.0
-
 [node name="CollisionShape2D" type="CollisionShape2D" parent="WaterZone" unique_id=600360960]
-position = Vector2(123, 81)
-shape = SubResource("RectangleShape2D_me3gb")
-
-[node name="Label" type="Label" parent="WaterZone" unique_id=1441278915]
-offset_left = 89.0
-offset_top = -34.0
-offset_right = 136.0
-offset_bottom = -11.0
-text = "Water"
-
-[node name="WaterDispenser" type="TextureRect" parent="WaterZone" unique_id=653507473]
-offset_left = 72.0
-offset_top = -5.0
-offset_right = 167.0
-offset_bottom = 136.0
-texture = ExtResource("6_mbhss")
-=======
-offset_left = -15.0
-offset_top = -10.0
-offset_right = 106.0
-offset_bottom = 114.0
-
-[node name="CollisionShape2D" type="CollisionShape2D" parent="WaterZone" unique_id=600360960]
-position = Vector2(42, 53)
+position = Vector2(29, 37.914063)
 shape = SubResource("RectangleShape2D_vjv1g")
 
 [node name="Label" type="Label" parent="WaterZone" unique_id=1441278915]
@@ -268,12 +217,6 @@ text = "Water"
 
 [node name="TeaBagZone" type="Area2D" parent="." unique_id=1189748088]
 position = Vector2(683, 36)
-
-[node name="ColorRect" type="ColorRect" parent="TeaBagZone" unique_id=534731348]
-offset_left = 60.0
-offset_top = 47.0
-offset_right = 184.0
-offset_bottom = 168.0
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="TeaBagZone" unique_id=1383467227]
 position = Vector2(122, 108)
@@ -289,12 +232,6 @@ text = "Tea"
 [node name="ChocolateZone" type="Area2D" parent="." unique_id=1775440551]
 position = Vector2(523, 36)
 
-[node name="ColorRect" type="ColorRect" parent="ChocolateZone" unique_id=1449151278]
-offset_left = 60.0
-offset_top = 47.0
-offset_right = 184.0
-offset_bottom = 168.0
-
 [node name="CollisionShape2D" type="CollisionShape2D" parent="ChocolateZone" unique_id=612466439]
 position = Vector2(122, 108)
 shape = SubResource("RectangleShape2D_vm0ms")
@@ -308,12 +245,6 @@ text = "Hot Choclate"
 
 [node name="CaramelZone" type="Area2D" parent="." unique_id=100870385]
 position = Vector2(924, 240)
-
-[node name="ColorRect" type="ColorRect" parent="CaramelZone" unique_id=996574521]
-offset_left = 60.0
-offset_top = 47.0
-offset_right = 184.0
-offset_bottom = 168.0
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="CaramelZone" unique_id=281174390]
 position = Vector2(122, 108)
@@ -329,12 +260,6 @@ text = "Caramel"
 [node name="VanillaZone" type="Area2D" parent="." unique_id=290478892]
 position = Vector2(791, 241)
 
-[node name="ColorRect" type="ColorRect" parent="VanillaZone" unique_id=1170924076]
-offset_left = 60.0
-offset_top = 47.0
-offset_right = 184.0
-offset_bottom = 168.0
-
 [node name="CollisionShape2D" type="CollisionShape2D" parent="VanillaZone" unique_id=1542553428]
 position = Vector2(122, 108)
 shape = SubResource("RectangleShape2D_vm0ms")
@@ -345,23 +270,12 @@ offset_top = 16.0
 offset_right = 177.0
 offset_bottom = 39.0
 text = "Vanilla"
->>>>>>> 66a65979b5b09b7235e9b0fb13d2ef07eab87439
 
 [node name="BinZone" type="Area2D" parent="." unique_id=1147197674]
 position = Vector2(923, 292)
 
-<<<<<<< HEAD
-[node name="ColorRect" type="ColorRect" parent="BinZone" unique_id=718437079]
-visible = false
-offset_left = -13.0
-offset_top = 210.0
-offset_right = 162.0
-offset_bottom = 357.0
-
-=======
->>>>>>> 66a65979b5b09b7235e9b0fb13d2ef07eab87439
 [node name="CollisionShape2D" type="CollisionShape2D" parent="BinZone" unique_id=700627774]
-position = Vector2(71.34375, 271.3125)
+position = Vector2(79, 278)
 shape = SubResource("RectangleShape2D_4vjdn")
 
 [node name="Label" type="Label" parent="BinZone" unique_id=243316520]
@@ -395,3 +309,49 @@ text = "TIME: "
 
 [node name="PourSound" type="AudioStreamPlayer2D" parent="." unique_id=1523726281]
 unique_name_in_owner = true
+
+[node name="Item(21)" type="Sprite2D" parent="." unique_id=88027877]
+position = Vector2(738, 334)
+scale = Vector2(6.850007, 6.850007)
+texture = ExtResource("8_4vjdn")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=1405029492]
+layout_mode = 0
+offset_left = 534.0
+offset_top = 180.0
+offset_right = 917.0
+offset_bottom = 203.0
+color = Color(0.69411767, 0.45882353, 0.25882354, 1)
+
+[node name="ColorRect2" type="ColorRect" parent="." unique_id=2059386859]
+layout_mode = 0
+offset_left = 534.0
+offset_top = 203.0
+offset_right = 917.0
+offset_bottom = 221.0
+color = Color(0.49411765, 0.3019608, 0.2, 1)
+
+[node name="Chocolate" type="Sprite2D" parent="." unique_id=1686032851]
+position = Vector2(648, 145)
+texture = ExtResource("9_olphu")
+
+[node name="CaramelSyrup" type="Sprite2D" parent="." unique_id=2060609]
+position = Vector2(1046.9999, 331.99997)
+scale = Vector2(10.808596, 10.808596)
+texture = ExtResource("10_wuc4g")
+hframes = 4
+vframes = 4
+frame = 1
+
+[node name="VanillaSyrup" type="Sprite2D" parent="." unique_id=1255305261]
+position = Vector2(914, 335)
+scale = Vector2(10.808596, 10.808596)
+texture = ExtResource("10_wuc4g")
+hframes = 4
+vframes = 4
+frame = 2
+
+[node name="TeaBag" type="Sprite2D" parent="." unique_id=778380943]
+position = Vector2(806, 158)
+scale = Vector2(3.21875, 3.21875)
+texture = ExtResource("11_dd2ri")
